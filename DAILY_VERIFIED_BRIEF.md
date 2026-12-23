@@ -1,9 +1,8 @@
-# LA Clipper Intel — Daily Verified Brief (Grok → Claude Bridge)
+# LA Clipper Intel — Daily Verified Brief
 
 **Last verified:** Tuesday, December 22, 2026 — 2:50 PM PT  
 **Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, NBA.com, nba.com/clippers, Basketball Reference, X beat)  
 **ElevenLabs status:** All Systems Operational (checked Dec 22, 2026 — 2:50 PM PT via status.elevenlabs.io)  
-**Rule for Claude:** Read this file before scripting, fact-checking, or scheduling any post. Never use rolling averages or unverified stats—use fixed-date box scores and live-verified numbers only. Do NOT auto-post to X via Blotato (Grok handles X organic drafts).
 
 ---
 
@@ -65,7 +64,6 @@
 - **Never call Intuit Dome "Crypto.com Arena"** (home arena is Intuit Dome, Inglewood, CA).
 - **Never treat the secondhand Chris Mannix "everyone except Wagler available / Garland to Memphis" rumor as confirmed fact.**
 - **Never take personal jabs at ownership or repeat unsourced/sensational legal claims** (Clippers PR / Cooper Dzierzanowski is reviewing accounts for a Tier 2 credential).
-- **Never auto-post to X via Blotato** (Grok handles X organic drafts to keep posts eligible for X Original Content Rewards).
 
 ---
 
@@ -85,4 +83,4 @@
 - *"Between Brook Lopez ($9.19M) and Max Strus, who brings back the cleanest draft asset before Feb 11?"*
 
 ---
-*Shared handoff maintained by Clipper Intel — X & Breaking Radar & Grok Bot for Claude's video/publishing pipeline.*
+*Maintained by Clipper Intel — X & Breaking Radar.*
