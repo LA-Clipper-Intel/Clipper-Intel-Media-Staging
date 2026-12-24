@@ -1,63 +1,55 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Wednesday, December 23, 2026 — 6:35 PM PT  
-**Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, NBA.com, Official NBA Injury Report, Basketball Reference, X beat)  
-**ElevenLabs status:** All Systems Operational (checked Dec 23, 2026 — 6:35 PM PT via status.elevenlabs.io)  
+**Last verified:** Wednesday, December 23, 2026 — 10:45 PM PT  
+**Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, AP/CBS Los Angeles, X beat writers)  
+**ElevenLabs status:** All Systems Operational (checked Dec 23, 2026 — 10:42 PM PT via status.elevenlabs.io)  
 
 ---
 
 ## 1. Last Game & Next Game (Fixed-Date Box Score + Live Schedule)
 
 ### Last Game
-- **Date / Matchup:** Mon, Dec 21, 2026 — Denver Nuggets at LA Clippers (Intuit Dome, Inglewood, CA)
-- **Final Score:** Nuggets 126, Clippers 88 (**L**, worst home loss in Intuit Dome history)
-- **Current Record & Standings:** **5–23** (.179) — 14th in Western Conference (18.5 GB, 4–9 Home, 1–14 Away, **L8**, 1–9 L10) — *Source: ESPN NBA Standings, checked Dec 23, 2026 at 6:35 PM PT*
-- **Top 3 Clippers Lines (Dec 21 fixed-date box score — ESPN / NBA.com):**
-  1. **Aaron Gordon:** 13 PTS, 7 REB, 1 AST, 1 BLK (5–14 FG, 0–2 3PT, 3–4 FT, 23 MIN) — Clippers debut
-  2. **Brook Lopez:** 12 PTS, 0 REB, 1 AST, 2 STL, 1 BLK (4–8 FG, 4–6 3PT, 20 MIN)
-  3. **Cam Christie:** 11 PTS, 3 REB, 1 AST (4–6 FG, 3–4 3PT, 9 MIN)
-  - *Notable rookie line:* **Keaton Wagler:** 7 PTS, 5 REB, 2 AST (1–17 FG, 0–9 3PT, 5–7 FT, 31 MIN — first career start)
+- **Date / Matchup:** Wed, Dec 23, 2026 — Golden State Warriors at LA Clippers (Intuit Dome, Inglewood, CA)
+- **Final Score:** Clippers 114, Warriors 109 (**W** — snapped 8-game losing streak, longest in 9 years; first win in 22 days; first Intuit Dome win in 38 days; GSW leads season series 2–1)
+- **Current Record & Standings:** **6–23** (.207) — 14th in Western Conference (18.5 GB, 5–9 Home, 1–14 Away, **W1**, 2–8 L10, 108.3 PPG, 115.8 OPP PPG, -7.5 DIFF) — *Source: ESPN NBA Standings, checked Dec 23, 2026 at 10:42 PM PT*
+- **Top 3 Clippers Lines (Dec 23 fixed-date box score — ESPN):**
+  1. **Aaron Gordon:** 19 PTS, 4 REB, 5 AST (5–11 FG, 2–7 3PT, 7–8 FT, 32 MIN) — Game 2 as a Clipper
+  2. **Max Strus:** 18 PTS, 12 REB, 4 AST, 2 STL (7–14 FG, 4–10 3PT, 37 MIN off the bench, +13)
+  3. **Brook Lopez:** 18 PTS, 7 REB, 3 AST, 1 BLK (6–8 FG, 5–7 3PT, 1–1 FT, 22 MIN off the bench, +22)
+- **Other Notable Dec 23 Lines (ESPN):** Kobe Sanders 16 PTS, 4 REB (6–12 FG, 4–6 3PT, 26 MIN, +9); Brandon Ingram 11 PTS, 3 REB, 6 AST (3–13 FG, 36 MIN); Baba Miller 11 PTS, 6 REB, 3 AST, 2 BLK (27 MIN); Jalen Pickett 6 PTS, 5 AST (17 MIN, +19).
 - **Prior Recent Results (Fixed-Date — ESPN):**
+  - Mon, Dec 21 vs. Denver Nuggets — **L 126–88** (Intuit Dome)
   - Sun, Dec 20 vs. Indiana Pacers — **L 132–124** (Intuit Dome)
-  - Fri, Dec 18 @ Miami Heat — **L 117–106**
 
-### Next Game & Upcoming Schedule (All Times PT — ESPN Schedule, checked Dec 23, 2026 at 6:35 PM PT)
-- **Next Game (TONIGHT):** **Wed, Dec 23, 2026 — 7:30 PM PT** vs. Golden State Warriors (15–14, 10th in West, 5–11 Away; GSW leads season series 2–0) — **Home** (Intuit Dome, ClipperVision / NBA League Pass)
-- **Sat, Dec 26 — 7:30 PM PT:** vs. Memphis Grizzlies (Home — Intuit Dome)
+### Next Game & Upcoming Schedule (All Times PT — ESPN Schedule, checked Dec 23, 2026 at 10:42 PM PT)
+- **Next Game:** **Sat, Dec 26, 2026 — 7:30 PM PT** vs. Memphis Grizzlies — **Home** (Intuit Dome)
 - **Sun, Dec 27 — 6:00 PM PT:** vs. Philadelphia 76ers (Home — Intuit Dome)
 - **Tue, Dec 29 — 4:00 PM PT:** @ Indiana Pacers (Away)
 - **Thu, Dec 31 — 12:00 PM PT:** @ Cleveland Cavaliers (Away)
+- **Fri, Jan 1 — 4:30 PM PT:** @ Toronto Raptors (Away)
 
 ---
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
 
-- **Keaton Wagler (G):** **Out** for Wed, Dec 23 vs. GSW (left groin soreness from a play in Monday's game vs. Denver; first missed game of the 2026–27 season). Pregame update (5:42 PM PT): day-to-day and absence is not expected to be extended. — *Source: ESPN NBA Injuries / Tomer Azarly (@TomerAzarly) & Joey Linn (@joeylinn_), checked Dec 23, 2026 at 6:35 PM PT*
-- **Isaiah Jackson (F/C):** **Out** for Wed, Dec 23 vs. GSW (illness; second straight missed game). Pregame update (5:44 PM PT): feeling better, "not at full strength," not in concussion protocol, and progressing toward a return. — *Source: ESPN NBA Injuries / Tomer Azarly (@TomerAzarly), checked Dec 23, 2026 at 6:35 PM PT*
-- **Darius Garland (G):** **Available / Off injury report** for Wed, Dec 23 vs. GSW (returning after resting Dec 21 vs. Denver) — *Source: ESPN NBA Injuries & Dec 22 Official NBA Injury Report, checked Dec 23, 2026 at 6:35 PM PT*
-- **Bradley Beal (G):** **Out** (right knee injury management) — *Source: ESPN NBA Injuries / Justin Russo, checked Dec 23, 2026 at 6:35 PM PT*
-- **Jordan Miller (G/F):** **Out** (left rotator cuff surgery Aug 26) — *Source: ESPN NBA Injuries / Law Murray, checked Dec 23, 2026 at 6:35 PM PT*
-- **Opponent Context (Golden State Warriors — Wed, Dec 23 @ LAC):** Official Dec 23 NBA Injury Report (12:45 PM PT / 3:45 PM ET) & ESPN NBA Injuries; Steve Kerr pregame availability (6:02–6:03 PM PT) (checked Dec 23, 2026 at 6:35 PM PT):
-  - **Stephen Curry (G):** **Questionable / Game-time decision** (right elbow injury management; warming up pregame in a sleeve with intention to play per Steve Kerr, Anthony Slater @anthonyVslater & Tomer Azarly @TomerAzarly; 10 points shy of 27,000 career points)
-  - **Draymond Green (F):** **Questionable / Game-time decision** (left abdominal injury management; told Steve Kerr he felt he could go and warming up with intention to play per Steve Kerr, Anthony Slater @anthonyVslater & Tomer Azarly @TomerAzarly)
-  - **Al Horford (C):** **Available / Off injury report** (cleared after sitting Tuesday vs. Dallas with bilateral low back injury management)
-  - **Charles Bassey (C):** **Probable** (illness)
-  - **De'Anthony Melton (G):** **Out** (left knee injury management)
-  - **Jimmy Butler III (F):** **Out** (knee), **Moses Moody (G):** **Out** (knee), and **Kristaps Porzingis (C):** **Out** (stepping away from basketball)
-  - *Source: Official NBA Injury Report (Dec 23, 12:45 PM PT / 3:45 PM ET) & ESPN NBA Injuries, checked Dec 23, 2026 at 6:35 PM PT*
-- **Active Roster Trade Status (Dec 16/17 Trade):** **Aaron Gordon** and **Zeke Nnaji** are active Clippers (Gordon debuted Dec 21 vs. Denver); **Rui Hachimura**, **Derrick Jones Jr.**, and **Kris Dunn** are with Denver — *Source: ESPN / NBA.com Dec 21 box score, checked Dec 23, 2026 at 6:35 PM PT*
+- **Darius Garland (G):** **Left ankle sprain** — exited in the 1st quarter of Wed, Dec 23 vs. GSW (8 MIN, 2 PTS, 1–2 FG, 2 AST, 2 STL, +2) and was **ruled OUT** for the remainder of the game at 8:21 PM PT (initially cleared to return at 8:06 PM PT, downgraded to questionable at 8:14 PM PT, then ruled out). Status for Sat, Dec 26 vs. Memphis TBD. — *Source: Law Murray (@LawMurrayTheNU), Joey Linn (@joeylinn_), Tomer Azarly (@TomerAzarly), ESPN Box Score, checked Dec 23, 2026 at 10:42 PM PT*
+- **Yanic Konan Niederhäuser (C):** **Head injury** — exited in the 3rd quarter of Wed, Dec 23 vs. GSW (15 MIN, 8 PTS, 4–5 FG, 5 REB, 1 BLK, -14) and was **ruled OUT** for the remainder of the game at 9:29 PM PT. Status for Sat, Dec 26 vs. Memphis TBD. — *Source: Tomer Azarly (@TomerAzarly), Law Murray (@LawMurrayTheNU), ESPN Box Score, checked Dec 23, 2026 at 10:42 PM PT*
+- **Keaton Wagler (G):** **Out** (left groin soreness from a play in Monday's game vs. Denver; missed Wed, Dec 23 vs. GSW — first missed game of the 2026–27 season). Head coach Tyronn Lue said pregame (5:42 PM PT) he is day-to-day and the absence is not expected to be extended. — *Source: ESPN NBA Injuries / Tomer Azarly (@TomerAzarly) & Joey Linn (@joeylinn_), checked Dec 23, 2026 at 10:42 PM PT*
+- **Isaiah Jackson (F/C):** **Out** (illness; missed second straight game Wed, Dec 23 vs. GSW). Pregame update (5:44 PM PT): feeling better, "not at full strength," not in concussion protocol, and progressing toward a return. — *Source: ESPN NBA Injuries / Tomer Azarly (@TomerAzarly), checked Dec 23, 2026 at 10:42 PM PT*
+- **Bradley Beal (G):** **Out** (right knee injury management) — *Source: ESPN NBA Injuries / Justin Russo, checked Dec 23, 2026 at 10:42 PM PT*
+- **Jordan Miller (G/F):** **Out** (left rotator cuff surgery Aug 26; re-evaluated in six months) — *Source: ESPN NBA Injuries / Law Murray, checked Dec 23, 2026 at 10:42 PM PT*
+- **Active Roster Trade Status (Dec 16/17 Trade):** **Aaron Gordon** and **Zeke Nnaji** are active Clippers (Gordon has played 2 games; Nnaji was DNP-Coach's Decision Dec 23 vs. GSW); **Rui Hachimura**, **Derrick Jones Jr.**, and **Kris Dunn** are with Denver — *Source: ESPN Dec 23 box score, checked Dec 23, 2026 at 10:42 PM PT*
 - **Key Contract / Sell-Off Note:** Brook Lopez ($9,187,500 this season — *Source: Basketball Reference*). Trade Deadline: Thursday, Feb 11, 2027.
 
 ---
 
 ## 3. Confirmed News (With Source)
 
-- **Clippers Game Day vs. Warriors (Wed, Dec 23, 7:30 PM PT, Intuit Dome):** **Keaton Wagler** (left groin soreness) and **Isaiah Jackson** (illness) are **OUT**; **Darius Garland** is off the injury report and cleared to return after resting Monday. (*Sources: ESPN NBA Injuries, Law Murray @LawMurrayTheNU, Tomer Azarly @TomerAzarly, Justin Russo @FlyByKnite*)
-- **No confirmed Clippers trades, signings, or coaching moves** overnight into Dec 23, 2026 as of 6:35 PM PT (*checked @ShamsCharania, @TheSteinLine, @LawMurrayTheNU, @TomerAzarly, @joeylinn_, ESPN, NBA.com*).
-- **Pregame injury updates (Dec 23, 5:42–6:03 PM PT):** Clippers expect Keaton Wagler's left groin soreness (from a play vs. Denver) to be day-to-day and not an extended absence (*Sources: Tomer Azarly @TomerAzarly, Joey Linn @joeylinn_*); Isaiah Jackson (illness) is feeling better, not in concussion protocol, and progressing toward a return (*Source: Tomer Azarly @TomerAzarly*).
-- **Warriors B2B rest note (Dec 22–23):** On Golden State's official Dec 23 injury report for tonight's game at Intuit Dome, **Stephen Curry** (right elbow) and **Draymond Green** (left abdominal) are officially **Questionable**, **Al Horford** is **cleared / off the injury report**, **Charles Bassey** (illness) is **Probable**, and **De'Anthony Melton** (left knee) is **Out**. Pregame, Steve Kerr said both Stephen Curry (right elbow, warming up in a sleeve) and Draymond Green (left abdominal) are game-time decisions warming up with the intention to play. (*Sources: Official NBA Injury Report, ESPN NBA Injuries, Tomer Azarly @TomerAzarly, Anthony Slater @anthonyVslater, Underdog NBA*)
-- **Aaron Gordon / Nikola Jokic exchange (Dec 21–22):** Following Gordon's Dec 21 quote (*"I will be looking to kill Denver every time we play them"*), Nikola Jokic responded to Tomer Azarly: *"That sounds like him."* (*Source: Tomer Azarly @TomerAzarly on X, Dec 22*)
-- **Intuit Dome arena lights incident (Dec 21):** Arena lights briefly went out during Marvin Bagley III's free throw in Monday's loss to Denver, drawing viral attention across X and sports aggregators. (*Source: X game clip @YanPeronn / Flipboard*)
+- **Darius Garland suffers left ankle sprain (Dec 23, 8:21 PM PT):** In his return from rest, Garland played 8 minutes in the 1st quarter vs. Golden State before tweaking his left ankle. He was initially cleared to return (8:06 PM PT), downgraded to questionable (8:14 PM PT), and ruled OUT for the remainder of the game at 8:21 PM PT. (*Sources: Law Murray @LawMurrayTheNU, Joey Linn @joeylinn_, Tomer Azarly @TomerAzarly*)
+- **Yanic Konan Niederhäuser ruled out with head injury (Dec 23, 9:29 PM PT):** Starting center Niederhäuser (8 PTS, 5 REB, 1 BLK in 15 MIN) was ruled OUT for the remainder of Clippers-Warriors with a head injury during the 3rd quarter. (*Sources: Tomer Azarly @TomerAzarly, Law Murray @LawMurrayTheNU*)
+- **Clippers snap 8-game losing streak, beat Warriors 114–109 (Dec 23):** LA spoiled Stephen Curry's 27,000-point milestone night (32 PTS, 10 REB, 5–17 3PT) to improve to 6–23—its first win in 22 days and first home win at Intuit Dome in 38 days. The Clippers outscored Golden State 19–2 in fast-break points (their largest fast-break margin of the season) despite missing both top point guards (Wagler out, Garland out after 8 minutes). (*Sources: ESPN Box Score, AP / CBS Los Angeles, Law Murray @LawMurrayTheNU*)
+- **No confirmed Clippers trades, signings, or coaching moves** as of Dec 23, 2026 at 10:45 PM PT (*checked @ShamsCharania, @TheSteinLine, @LawMurrayTheNU, @TomerAzarly, @joeylinn_, ESPN*).
+- **Clippers holiday community initiative (Dec 23):** The entire LA Clippers organization—players, basketball/business operations staff, and season-ticket members—made 1,000 Build-A-Bear toys with recorded holiday messages for local schools, organizations, and families. (*Source: Tomer Azarly @TomerAzarly*)
 
 ---
 
@@ -73,7 +65,7 @@
 - **Never use rolling season averages** in place of fixed-date box scores.
 - **Never call Intuit Dome "Crypto.com Arena"** (home arena is Intuit Dome, Inglewood, CA).
 - **Never treat the secondhand Chris Mannix "everyone except Wagler available / Garland to Memphis" rumor as confirmed fact.**
-- **Never assume Stephen Curry or Draymond Green are OUT for tonight vs. LAC** (both are officially Questionable on the Dec 23 NBA Injury Report) **or that Al Horford is out** (Horford is cleared and off the injury report).
+- **Never speculate on a concussion diagnosis or timeline for Yanic Konan Niederhäuser or Darius Garland** beyond the officially confirmed descriptions (head injury; left ankle sprain).
 - **Never take personal jabs at ownership or repeat unsourced/sensational legal claims** (Clippers PR / Cooper Dzierzanowski is reviewing accounts for a Tier 2 credential).
 
 ---
@@ -81,19 +73,19 @@
 ## 6. Trending X Fan Debates (With Suggested Angle) & Saturday Mailbag Questions
 
 ### Trending X Fan Debates
-1. **Intuit Dome "lights-out" free throw moment during Monday's Nuggets game**
-   - *Suggested angle:* Keep it lighthearted and PR-safe—Intuit Dome's Wall is already an elite home-court advantage, no need to literally turn off the lights to defend the paint; LA's defense just needs to lock in with the lights ON tonight vs. Golden State.
-2. **Warriors B2B at Intuit Dome: Horford cleared; Curry & Draymond game-time decisions warming up with intention to play as Garland returns**
-   - *Suggested angle:* Al Horford is cleared and off the injury report, while Stephen Curry (10 points shy of 27,000 career points) and Draymond Green are game-time decisions warming up with the intention to play per Steve Kerr on the second night of a back-to-back as Darius Garland returns for LA.
-3. **Keaton Wagler's first NBA DNP (left groin) & unconfirmed "only untouchable" trade chatter**
-   - *Suggested angle:* Smart to play it safe with a 19-year-old's groin on a 5–23 squad right after his 31-minute first start; keep the Mannix trade-block talk framed strictly as unconfirmed chatter.
-4. **Aaron Gordon's Game 2 as a Clipper (first look alongside Darius Garland)**
-   - *Suggested angle:* After the emotional Denver debut and Jokic's *"That sounds like him"* reaction, tonight is the first real look at how Garland and Gordon fit together in Inglewood.
+1. **Point guard crisis after Darius Garland's left ankle sprain + Keaton Wagler's groin soreness**
+   - *Suggested angle:* LA closed out the Warriors with zero true PGs on the floor after Garland went down in Q1 and Wagler sat out; Jalen Pickett (+19 in 17 MIN, 5 AST) stabilized the offense and may have to start Saturday vs. Memphis per Law Murray.
+2. **Aaron Gordon + Baba Miller transition chemistry ("Lob City" throwback reverse alley-oop)**
+   - *Suggested angle:* Two days after Gordon said he wanted to hoop with Baba Miller, Baba tossed him a transition reverse alley-oop in a 19–2 fast-break demolition of Golden State.
+3. **Max Strus (18/12 in 37 MIN) & Brook Lopez (18 PTS, 5–7 3PT, +22) carrying the bench**
+   - *Suggested angle:* Brook Lopez is 38, making $9.19M, shooting 63.3 TS% (3rd among 50 NBA seasons by 38+ players with 100+ 3PA per Justin Russo), and just went +22 against Golden State—prime trade-deadline showcase fuel.
+4. **Development vs. competing: young starters' +/- vs. veteran bench surge**
+   - *Suggested angle:* Law Murray highlighted the contrast—Baba Miller (-22) and Yanic Konan Niederhäuser (-14 before his head injury) struggled in +/- while veterans Strus (+13) and Lopez (+22) built and held the lead.
 
 ### Top Fan Questions for Saturday Mailbag
-- *"With Darius Garland returning tonight and Keaton Wagler out with groin soreness, what do you want to see most from the Garland–Aaron Gordon two-man game against Golden State?"*
-- *"If the Clippers truly view Keaton Wagler as the lone untouchable, who is the #1 veteran you move first before the Feb 11 deadline—Brook Lopez ($9.19M) or someone else?"*
-- *"Looking back at the 2026 draft, are Clippers fans still 100% locked in on Keaton Wagler over the guards drafted right around him (like Brooklyn's Mikel Brown Jr.)?"*
+- *"With Darius Garland (left ankle sprain) and Keaton Wagler (groin) both banged up, should Jalen Pickett get the starting PG nod Saturday against Memphis?"*
+- *"After Brook Lopez's 18-point, 5-for-7 from three, +22 night against Golden State, what's the realistic trade-deadline return for a 38-year-old center on a $9.19M deal shooting 63.3 TS%?"*
+- *"How excited are you about the Baba Miller–Aaron Gordon athletic pairing after that reverse alley-oop, and should LA keep playing fast like tonight's 19–2 fast-break edge?"*
 
 ---
 *Maintained by Clipper Intel — X & Breaking Radar.*
