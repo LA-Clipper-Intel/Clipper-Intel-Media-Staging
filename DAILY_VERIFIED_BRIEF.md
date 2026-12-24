@@ -66,6 +66,8 @@
 - **Never use rolling season averages** in place of fixed-date box scores.
 - **Never call Intuit Dome "Crypto.com Arena"** (home arena is Intuit Dome, Inglewood, CA).
 - **Never treat the secondhand Chris Mannix "everyone except Wagler available / Garland to Memphis" rumor as confirmed fact.**
+- **Never speculate on a concussion diagnosis or timeline for Yanic Konan Niederhäuser or Darius Garland** beyond the officially confirmed descriptions (head injury; left ankle sprain).
+- **Never take personal jabs at ownership or repeat unsourced/sensational legal claims** (Clippers PR / Cooper Dzierzanowski is reviewing accounts for a Tier 2 credential).
 
 ---
 
@@ -89,3 +91,6 @@
 1. **Brook Lopez's Trade Price:** With Brook shooting 63.3% TS at age 38 on a $9.19M expiring contract, is a protected 1st-round pick realistic before Feb 11, or do you pivot to multiple 2nds + a young rotation player?
 2. **Saturday Point Guard Plan vs. Memphis:** If both Darius Garland (left ankle) and Keaton Wagler (left groin) sit Saturday, should Ty Lue start Jalen Pickett (+19 vs. GSW) and lean into Point-Aaron Gordon?
 3. **Youth Shot Diet at 6–23:** Should Kobe Sanders (16 PTS, 4–6 3PT vs. GSW), Baba Miller, and Keaton Wagler be prioritized for 15+ shots a night over Brandon Ingram and veteran wings the rest of the season?
+
+---
+*Maintained by Clipper Intel — X & Breaking Radar.*
