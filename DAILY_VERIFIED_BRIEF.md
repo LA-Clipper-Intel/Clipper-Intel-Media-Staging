@@ -32,7 +32,7 @@
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
 
-- **Darius Garland (G):** **GTD** (left ankle sprain — exited in the 1st quarter of Wed, Dec 23 vs. GSW after 8 MIN, 2 PTS, 1–2 FG, 2 AST, 2 STL, +2; ESPN updated status to GTD on Dec 24 citing SI.com's Farbod Esnaashari). — *Source: ESPN NBA Injuries, checked Dec 25, 2026 at 6:34 AM PT*
+- **Darius Garland (G):** **Day-To-Day** (left ankle sprain — exited in the 1st quarter of Wed, Dec 23 vs. GSW after 8 MIN, 2 PTS, 1–2 FG, 2 AST, 2 STL, +2; ESPN updated status to Day-To-Day on Dec 24 citing SI.com's Farbod Esnaashari). — *Source: ESPN NBA Injuries, checked Dec 25, 2026 at 6:34 AM PT*
 - **Yanic Konan Niederhäuser (C):** **TBD** (head injury — exited in the 3rd quarter of Wed, Dec 23 vs. GSW after 15 MIN, 8 PTS, 4–5 FG, 5 REB, 1 BLK and was ruled out for the remainder of the game; not listed on ESPN's injury table as of Friday morning; official status for Sat, Dec 26 vs. Memphis pending Saturday's NBA injury report). — *Source: ESPN NBA Injuries / Tomer Azarly (@TomerAzarly), Law Murray (@LawMurrayTheNU), checked Dec 25, 2026 at 6:34 AM PT*
 - **Keaton Wagler (G):** **Out** (left groin soreness; missed Wed, Dec 23 vs. GSW — first missed game of the 2026–27 season; Tyronn Lue said pregame Dec 23 he is day-to-day). — *Source: ESPN NBA Injuries / Tomer Azarly (@TomerAzarly), checked Dec 25, 2026 at 6:34 AM PT*
 - **Isaiah Jackson (F/C):** **Out** (illness; missed Wed, Dec 23 vs. GSW). — *Source: ESPN NBA Injuries / Justin Russo (@FlyByKnite), checked Dec 25, 2026 at 6:34 AM PT*
@@ -46,7 +46,7 @@
 ## 3. Confirmed News (With Source)
 
 - **Clippers idle on Christmas Day; back-to-back opens Saturday at Intuit Dome (Dec 25):** LA is off Dec 24–25 after snapping its 8-game losing streak with Wednesday's 114–109 win over Golden State, then hosts 5th-seeded Memphis (21–11) on Sat, Dec 26 at 7:30 PM PT and Philadelphia on Sun, Dec 27 at 6:00 PM PT. (*Source: ESPN Schedule & Standings, checked Dec 25, 2026 at 6:34 AM PT*)
-- **Darius Garland listed GTD on ESPN (Dec 24–25):** ESPN moved Garland (left ankle) to Game-Time Decision on Dec 24 ahead of Saturday's game vs. Memphis. (*Source: ESPN NBA Injuries, checked Dec 25, 2026 at 6:34 AM PT*)
+- **Darius Garland listed Day-To-Day on ESPN (Dec 24–25):** ESPN moved Garland (left ankle) to Day-To-Day on Dec 24 ahead of Saturday's game vs. Memphis. (*Source: ESPN NBA Injuries, checked Dec 25, 2026 at 6:34 AM PT*)
 - **Aaron Gordon embraces "floor general" role (Dec 23–24):** After Garland exited in Q1 vs. GSW, Gordon posted 19 PTS, 4 REB, 5 AST and called himself comfortable as an "extension of Ty on offense and JVG on defense." (*Sources: ESPN, Joey Linn @joeylinn_, Farbod Esnaashari @Farbod_E*)
 - **Brook Lopez historic 38+ shooting efficiency (Dec 24):** Among the 50 NBA player-seasons age 38+ with at least 100 3PA, Brook Lopez's 63.3 TS% this season ranks 3rd all-time behind only Stephen Curry (2026–27) and Kevin Durant (2026–27). (*Source: Justin Russo @FlyByKnite*)
 - **No confirmed Clippers trades, signings, or coaching moves** as of Dec 25, 2026 at 6:34 AM PT (*checked ESPN, @ShamsCharania, @TheSteinLine, @LawMurrayTheNU, @TomerAzarly, @joeylinn_, @FlyByKnite*).
@@ -66,7 +66,7 @@
 - **Never use rolling season averages** in place of fixed-date box scores.
 - **Never call Intuit Dome "Crypto.com Arena"** (home arena is Intuit Dome, Inglewood, CA).
 - **Never treat the secondhand Aaron Gordon flip rumor (@TheBigLead citing Scotto) or Chris Mannix "everyone except Wagler available / Garland to Memphis" rumor as confirmed fact.**
-- **Never speculate on a concussion diagnosis or timeline for Yanic Konan Niederhäuser or Darius Garland** beyond the officially confirmed descriptions (head injury; left ankle sprain, GTD).
+- **Never speculate on a concussion diagnosis or timeline for Yanic Konan Niederhäuser or Darius Garland** beyond the officially confirmed descriptions (head injury; left ankle sprain, Day-To-Day).
 - **Never take personal jabs at ownership or repeat unsourced/sensational legal claims** (Clippers PR / Cooper Dzierzanowski is reviewing accounts for a Tier 2 credential).
 
 ---
@@ -83,13 +83,16 @@
 3. **Brook Lopez & Max Strus Multi-Team Trade Machine Fever**
    - *Context:* Fans are already building 3-team deadline mock trades sending Brook Lopez ($9.19M expiring, 63.3 TS%) and Max Strus to contenders for young frontcourt pieces and first-round picks (https://x.com/mirakic2/status/2136355928316256301, https://x.com/NyxClipper/status/2136467594479587790).
    - *Suggested angle:* Lopez and Strus combined for 9 bench threes in the Warriors win—LA holds the leverage as a seller and should demand real draft equity, not filler.
-4. **Clippers vs. Memphis (Sat) & Philly (Sun) Back-to-Back With Garland GTD**
-   - *Context:* Garland is listed GTD (ankle) on ESPN while Wagler is day-to-day (groin) and Niederhäuser's head-injury status is TBD ahead of a tough Intuit Dome back-to-back vs. 21–11 Memphis and Philadelphia.
+4. **Clippers vs. Memphis (Sat) & Philly (Sun) Back-to-Back With Garland Day-To-Day**
+   - *Context:* Garland is listed Day-To-Day (ankle) on ESPN while Wagler is day-to-day (groin) and Niederhäuser's head-injury status is TBD ahead of a tough Intuit Dome back-to-back vs. 21–11 Memphis and Philadelphia.
    - *Suggested angle:* If Garland sits Saturday, give Jalen Pickett (+19 vs. GSW), Kobe Sanders (16 PTS, 4–6 3PT), and Point-AG the keys and see if the bench-three formula travels against a top-5 West defense.
 
 ### Top Fan Questions for Saturday Mailbag (Sat, Dec 26)
 1. **Should the Clippers keep Aaron Gordon past Feb 11 as a long-term PF/culture pillar, or flip him while his value is hot?**
 2. **What is the minimum return LA should accept for Brook Lopez ($9.19M expiring) and Max Strus at the deadline?**
-3. **If Darius Garland (GTD, ankle) and Keaton Wagler (groin) sit Saturday vs. Memphis, should Ty Lue start Jalen Pickett or lean into Point-Aaron Gordon?**
+3. **If Darius Garland (Day-To-Day, ankle) and Keaton Wagler (groin) sit Saturday vs. Memphis, should Ty Lue start Jalen Pickett or lean into Point-Aaron Gordon?**
 4. **How should LA balance crunch-time reps for Kobe Sanders, Baba Miller, and Keaton Wagler against showcasing veterans before Feb 11?**
 5. **Watching Rui Hachimura, Derrick Jones Jr., and Kris Dunn with Denver on Christmas Day—how do you grade the Dec 16 trade right now?**
+
+---
+*Maintained by Clipper Intel — X & Breaking Radar.*
