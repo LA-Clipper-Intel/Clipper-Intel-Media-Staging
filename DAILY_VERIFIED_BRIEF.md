@@ -1,8 +1,8 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Friday, December 25, 2026 — 2:38 PM PT  
+**Last verified:** Friday, December 25, 2026 — 6:45 PM PT  
 **Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, X beat writers, Tokchart)  
-**ElevenLabs status:** All Systems Operational (checked Dec 25, 2026 — 2:35 PM PT via status.elevenlabs.io)  
+**ElevenLabs status:** All Systems Operational (checked Dec 25, 2026 — 6:43 PM PT via status.elevenlabs.io)  
 
 ---
 
@@ -11,7 +11,7 @@
 ### Last Game
 - **Date / Matchup:** Wed, Dec 23, 2026 — Golden State Warriors at LA Clippers (Intuit Dome, Inglewood, CA)
 - **Final Score:** Clippers 114, Warriors 109 (**W** — snapped 8-game losing streak, longest in 9 years; first win in 22 days; first Intuit Dome win in 38 days; spoiled Stephen Curry's 27,000-point milestone night)
-- **Current Record & Standings:** **6–23** (.207) — 14th in Western Conference (19 GB, 5–9 Home, 1–14 Away, 3–5 Div, 5–18 Conf, **W1**, 2–8 L10, 108.3 PPG, 115.8 OPP PPG, -7.5 DIFF; ahead of 4–25 Sacramento in 15th, behind 8–24 New Orleans in 13th and 8–23 Utah in 12th) — *Source: ESPN NBA Standings, checked Dec 25, 2026 at 2:38 PM PT*
+- **Current Record & Standings:** **6–23** (.207) — 14th in Western Conference (19 GB, 5–9 Home, 1–14 Away, 3–5 Div, 5–18 Conf, **W1**, 2–8 L10, 108.3 PPG, 115.8 OPP PPG, -7.5 DIFF; ahead of 4–25 Sacramento in 15th, behind 8–24 New Orleans in 13th and 8–23 Utah in 12th) — *Source: ESPN NBA Standings, checked Dec 25, 2026 at 6:45 PM PT*
 - **Top 3 Clippers Lines (Wed, Dec 23 fixed-date box score — ESPN):**
   1. **Aaron Gordon:** 19 PTS, 4 REB, 5 AST (5–11 FG, 2–7 3PT, 7–8 FT, 32 MIN) — Game 2 as a Clipper
   2. **Max Strus:** 18 PTS, 12 REB, 4 AST, 2 STL (7–14 FG, 4–10 3PT, 37 MIN off the bench, +13)
@@ -21,7 +21,7 @@
   - Mon, Dec 21 vs. Denver Nuggets — **L 126–88** (Intuit Dome)
   - Sun, Dec 20 vs. Indiana Pacers — **L 132–124** (Intuit Dome)
 
-### Next Game & Upcoming Schedule (All Times PT — ESPN Schedule, checked Dec 25, 2026 at 2:38 PM PT)
+### Next Game & Upcoming Schedule (All Times PT — ESPN Schedule, checked Dec 25, 2026 at 6:45 PM PT)
 - **Next Game:** **Sat, Dec 26, 2026 — 7:30 PM PT** vs. Memphis Grizzlies (21–11, 5th in West, 12–3 Away) — **Home** (Intuit Dome)
 - **Sun, Dec 27 — 6:00 PM PT:** vs. Philadelphia 76ers (Home — Intuit Dome)
 - **Tue, Dec 29 — 4:00 PM PT:** @ Indiana Pacers (Away)
@@ -32,24 +32,24 @@
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
 
-- **Darius Garland (G):** **GTD / Day-To-Day** (left ankle sprain — exited in the 1st quarter of Wed, Dec 23 vs. GSW after 8 MIN, 2 PTS, 1–2 FG, 2 AST, 2 STL, +2; ESPN lists GTD since Dec 24 citing SI.com's Farbod Esnaashari). — *Source: ESPN NBA Injuries, checked Dec 25, 2026 at 2:38 PM PT*
-- **Yanic Konan Niederhäuser (C):** **TBD** (head injury — exited in the 3rd quarter of Wed, Dec 23 vs. GSW after 15 MIN, 8 PTS, 4–5 FG, 5 REB, 1 BLK and was ruled out for the remainder of the game; not listed on ESPN's injury table as of Friday afternoon; official status for Sat, Dec 26 vs. Memphis pending Saturday's NBA injury report). — *Source: ESPN NBA Injuries / Tomer Azarly (@TomerAzarly), Law Murray (@LawMurrayTheNU), checked Dec 25, 2026 at 2:38 PM PT*
-- **Keaton Wagler (G):** **GTD** (ESPN updated his status on Dec 25 from Out to GTD; left groin soreness; missed Wed, Dec 23 vs. GSW — first missed game of the 2026–27 season; Tyronn Lue said pregame Dec 23 he is day-to-day). — *Source: ESPN NBA Injuries / Tomer Azarly (@TomerAzarly), checked Dec 25, 2026 at 2:38 PM PT*
-- **Isaiah Jackson (F/C):** **GTD** (ESPN updated his status on Dec 25 from Out to GTD; illness; missed Wed, Dec 23 vs. GSW). — *Source: ESPN NBA Injuries / Justin Russo (@FlyByKnite), checked Dec 25, 2026 at 2:38 PM PT*
-- **Bradley Beal (G):** **Out** (right knee injury management). — *Source: ESPN NBA Injuries / Justin Russo (@FlyByKnite), checked Dec 25, 2026 at 2:38 PM PT*
-- **Jordan Miller (G/F):** **Out** (left rotator cuff surgery Aug 26; re-evaluated in six months). — *Source: ESPN NBA Injuries / Law Murray (@LawMurrayTheNU), checked Dec 25, 2026 at 2:38 PM PT*
-- **Active Roster Trade Status (Dec 16/17 Trade):** **Aaron Gordon** and **Zeke Nnaji** are active Clippers; **Rui Hachimura**, **Derrick Jones Jr.**, and **Kris Dunn** are with Denver. — *Source: ESPN, checked Dec 25, 2026 at 2:38 PM PT*
+- **Darius Garland (G):** **OUT** (left ankle sprain — officially ruled out for Sat, Dec 26 vs. Memphis after exiting Q1 of Wed, Dec 23 vs. GSW following 8 MIN, 2 PTS, 1–2 FG, 2 AST, 2 STL, +2; ESPN's Rotowire table still lags at GTD). — *Source: Official NBA Injury Report via Joey Linn (@joeylinn_) & Justin Russo (@FlyByKnite), checked Dec 25, 2026 at 6:45 PM PT*
+- **Keaton Wagler (G):** **Cleared / Available** (removed from the Dec 26 injury report and set to make his return Sat, Dec 26 vs. Memphis after missing Wed, Dec 23 vs. GSW with left adductor/groin soreness — his only missed game of 2026–27). — *Source: Official NBA Injury Report via Joey Linn (@joeylinn_) & @NBAInjuryAlert, checked Dec 25, 2026 at 6:45 PM PT*
+- **Yanic Konan Niederhäuser (C):** **Cleared / Not on Injury Report** (not listed on the Dec 26 injury report vs. Memphis after exiting Q3 of Wed, Dec 23 vs. GSW with a head injury following 15 MIN, 8 PTS, 4–5 FG, 5 REB, 1 BLK). — *Source: Official NBA Injury Report via Justin Russo (@FlyByKnite), checked Dec 25, 2026 at 6:45 PM PT*
+- **Isaiah Jackson (F/C):** **OUT** (illness — officially ruled out for Sat, Dec 26 vs. Memphis, 2nd straight game missed). — *Source: Official NBA Injury Report via Justin Russo (@FlyByKnite), checked Dec 25, 2026 at 6:45 PM PT*
+- **Bradley Beal (G):** **OUT** (right knee injury management). — *Source: Official NBA Injury Report via Justin Russo (@FlyByKnite) / ESPN NBA Injuries, checked Dec 25, 2026 at 6:45 PM PT*
+- **Jordan Miller (G/F):** **OUT** (left rotator cuff surgery Aug 26; re-evaluated in six months). — *Source: Official NBA Injury Report via Justin Russo (@FlyByKnite) / Law Murray (@LawMurrayTheNU), checked Dec 25, 2026 at 6:45 PM PT*
+- **Active Roster Trade Status (Dec 16/17 Trade):** **Aaron Gordon** and **Zeke Nnaji** are active Clippers; **Rui Hachimura**, **Derrick Jones Jr.**, and **Kris Dunn** are with Denver. — *Source: ESPN, checked Dec 25, 2026 at 6:45 PM PT*
 - **Key Contract / Trade Deadline Note:** Brook Lopez ($9,187,500 expiring — *Source: Basketball Reference*); Aaron Gordon ($103.6M across 2026–27 through 2028–29 — *Source: HoopsHype*). NBA Trade Deadline: Thursday, Feb 11, 2027.
 
 ---
 
 ## 3. Confirmed News (With Source)
 
-- **Clippers idle on Christmas Day; back-to-back opens Saturday at Intuit Dome (Dec 25):** LA is off Dec 24–25 after snapping its 8-game losing streak with Wednesday's 114–109 win over Golden State, then hosts 5th-seeded Memphis (21–11) on Sat, Dec 26 at 7:30 PM PT and Philadelphia on Sun, Dec 27 at 6:00 PM PT. (*Source: ESPN Schedule & Standings, checked Dec 25, 2026 at 2:38 PM PT*)
-- **ESPN lists Garland, Wagler, and Isaiah Jackson as GTD (Dec 25):** ESPN lists **Darius Garland (ankle)**, **Keaton Wagler (groin)**, and **Isaiah Jackson (illness)** as **GTD** as of Dec 25 ahead of Saturday's game vs. Memphis. (*Source: ESPN NBA Injuries, checked Dec 25, 2026 at 2:38 PM PT*)
+- **Clippers idle on Christmas Day; back-to-back opens Saturday at Intuit Dome (Dec 25):** LA is off Dec 24–25 after snapping its 8-game losing streak with Wednesday's 114–109 win over Golden State, then hosts 5th-seeded Memphis (21–11) on Sat, Dec 26 at 7:30 PM PT and Philadelphia on Sun, Dec 27 at 6:00 PM PT. (*Source: ESPN Schedule & Standings, checked Dec 25, 2026 at 6:45 PM PT*)
+- **Official Dec 26 Injury Report vs. Memphis — Darius Garland & Isaiah Jackson OUT, Keaton Wagler returning & Niederhäuser cleared (Dec 25, 5:26 PM PT):** The Clippers officially ruled **Darius Garland** (left ankle sprain) and **Isaiah Jackson** (illness) **OUT** for Saturday's 7:30 PM PT home game vs. Memphis (joining **Bradley Beal** and **Jordan Miller**). Rookie guard **Keaton Wagler** (left adductor/groin soreness) was removed from the injury report and will return, and **Yanic Konan Niederhäuser** (head injury Wed vs. GSW) is also off the injury report. (*Sources: Joey Linn @joeylinn_ https://x.com/joeylinn_/status/2136634619579818188, Justin Russo @FlyByKnite https://x.com/FlyByKnite/status/2136634636440842724, checked Dec 25, 2026 at 6:45 PM PT*)
 - **Aaron Gordon embraces "floor general" role (Dec 23–24):** After Garland exited in Q1 vs. GSW, Gordon posted 19 PTS, 4 REB, 5 AST and called himself comfortable as an "extension of Ty on offense and JVG on defense." (*Sources: ESPN, Joey Linn @joeylinn_, Farbod Esnaashari @Farbod_E*)
 - **Brook Lopez historic 38+ shooting efficiency (Dec 24):** Among the 50 NBA player-seasons age 38+ with at least 100 3PA, Brook Lopez's 63.3 TS% this season ranks 3rd all-time behind only Stephen Curry (2026–27) and Kevin Durant (2026–27). (*Source: Justin Russo @FlyByKnite*)
-- **No confirmed Clippers trades, signings, or coaching moves** as of Dec 25, 2026 at 2:38 PM PT (*checked ESPN, @ShamsCharania, @TheSteinLine, @LawMurrayTheNU, @TomerAzarly, @joeylinn_, @FlyByKnite, @ClipsNation, @Farbod_E*).
+- **No confirmed Clippers trades, signings, or coaching moves** as of Dec 25, 2026 at 6:45 PM PT (*checked ESPN, @ShamsCharania, @TheSteinLine, @LawMurrayTheNU, @TomerAzarly, @joeylinn_, @FlyByKnite, @ClipsNation, @Farbod_E*).
 
 ---
 
@@ -66,7 +66,7 @@
 - **Never use rolling season averages** in place of fixed-date box scores.
 - **Never call Intuit Dome "Crypto.com Arena"** (home arena is Intuit Dome, Inglewood, CA).
 - **Never treat the secondhand Aaron Gordon flip rumor (@TheBigLead citing Scotto) or Chris Mannix "everyone except Wagler available / Garland to Memphis" rumor as confirmed fact.**
-- **Never speculate on a concussion diagnosis or timeline for Yanic Konan Niederhäuser or Darius Garland** beyond the officially confirmed descriptions (head injury; left ankle sprain, Day-To-Day).
+- **Never speculate on a concussion diagnosis or long-term timeline for Yanic Konan Niederhäuser or Darius Garland** beyond the officially confirmed descriptions (Garland is officially OUT Dec 26 with a left ankle sprain; Niederhäuser is off the Dec 26 injury report after Wednesday's head injury).
 - **Never take personal jabs at ownership or repeat unsourced/sensational legal claims** (Clippers PR / Cooper Dzierzanowski is reviewing accounts for a Tier 2 credential).
 
 ---
@@ -83,14 +83,14 @@
 3. **Brook Lopez & Max Strus Multi-Team Trade Machine Fever**
    - *Context:* Fans are already building 3-team deadline mock trades sending Brook Lopez ($9.19M expiring, 63.3 TS%) and Max Strus to contenders for young frontcourt pieces and first-round picks (https://x.com/mirakic2/status/2136355928316256301, https://x.com/NyxClipper/status/2136467594479587790).
    - *Suggested angle:* Lopez and Strus combined for 9 bench threes in the Warriors win—LA holds the leverage as a seller and should demand real draft equity, not filler.
-4. **Clippers vs. Memphis (Sat) & Philly (Sun) Back-to-Back With Garland, Wagler, and Isaiah Jackson GTD**
-   - *Context:* ESPN lists Garland (ankle), Wagler (groin), and Isaiah Jackson (illness) as GTD, and Niederhäuser's head-injury status is TBD ahead of a tough Intuit Dome back-to-back vs. 21–11 Memphis and Philadelphia.
-   - *Suggested angle:* If Garland sits Saturday, give Jalen Pickett (+19 vs. GSW), Kobe Sanders (16 PTS, 4–6 3PT), and Point-AG the keys and see if the bench-three formula travels against a top-5 West defense.
+4. **Clippers vs. Memphis (Sat) & Philly (Sun) Back-to-Back With Garland OUT and Wagler + Niederhäuser Cleared**
+   - *Context:* Garland (ankle) and Isaiah Jackson (illness) are officially out, while Keaton Wagler returns and Niederhäuser is off the injury report, sparking starting-lineup debates (e.g., @clipfullyloaded floating Wagler–Ingram–Baba Miller–Aaron Gordon–Niederhäuser: https://x.com/clipfullyloaded/status/2136653665977135532) alongside Jalen Pickett (+19 vs. GSW), Kobe Sanders (16 PTS, 4–6 3PT), and Point-AG.
+   - *Suggested angle:* With Garland officially out Saturday, the starting-lineup debate sits alongside Jalen Pickett (+19 vs. GSW), Kobe Sanders (16 PTS, 4–6 3PT), and Point-AG against a top-5 West defense.
 
 ### Top Fan Questions for Saturday Mailbag (Sat, Dec 26)
 1. **Should the Clippers keep Aaron Gordon past Feb 11 as a long-term PF/culture pillar, or flip him while his value is hot?**
 2. **What is the minimum return LA should accept for Brook Lopez ($9.19M expiring) and Max Strus at the deadline?**
-3. **If Darius Garland (Day-To-Day, ankle) and Keaton Wagler (groin) sit Saturday vs. Memphis, should Ty Lue start Jalen Pickett or lean into Point-Aaron Gordon?**
+3. **With Darius Garland officially OUT Saturday vs. Memphis and Keaton Wagler back, should Ty Lue start Wagler at the 1, roll with Jalen Pickett, or lean into Point-Aaron Gordon?**
 4. **How should LA balance crunch-time reps for Kobe Sanders, Baba Miller, and Keaton Wagler against showcasing veterans before Feb 11?**
 5. **Watching Rui Hachimura, Derrick Jones Jr., and Kris Dunn with Denver on Christmas Day—how do you grade the Dec 16 trade right now?**
 
