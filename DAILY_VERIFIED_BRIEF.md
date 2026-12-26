@@ -96,3 +96,6 @@
   2. *From the Nuggets Christmas Day fallout:* Now that we've seen Dunn, DJJ, and Rui thriving in Denver, are you still happy with LA's Dec 16 return (unprotected 2031 1st + Aaron Gordon), or does it hinge on flipping Gordon by Feb 11?
   3. *From the @SleeperClippers poll:* If you only get one Clippers wish for the rest of 2026–27 — a top-5 pick, a Baba Miller breakout, or a deadline haul for Lopez/Strus — which one moves the needle most?
 - **Fresh Saturday Mailbag Callout Angle:** Game-day Saturday Mailbag drop before tonight's 7:30 PM PT tip vs. Memphis — ask Clipper Nation for their boldest take on tonight's Wagler/Gordon/Ingram lineup and their #1 Feb 11 trade deadline wish.
+
+---
+*Maintained by Clipper Intel — X & Breaking Radar.*
