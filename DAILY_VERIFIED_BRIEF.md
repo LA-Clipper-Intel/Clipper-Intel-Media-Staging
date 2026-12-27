@@ -1,8 +1,8 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Sunday, December 27, 2026 — 10:45 AM PT  
+**Last verified:** Sunday, December 27, 2026 — 2:45 PM PT  
 **Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, X beat writers, Tokchart)  
-**ElevenLabs status:** All Systems Operational (checked Dec 27, 2026 — 10:45 AM PT via status.elevenlabs.io); no ElevenLabs outage spotted  
+**ElevenLabs status:** All Systems Operational (checked Dec 27, 2026 — 2:40 PM PT via status.elevenlabs.io); no ElevenLabs outage spotted  
 
 ---
 
@@ -35,14 +35,16 @@
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
 
-- **Darius Garland (G):** **GTD** (left ankle sprain) — missed Sat, Dec 26 vs. Memphis. ESPN lists him GTD for Sun, Dec 27 vs. Philadelphia. — *Source: ESPN NBA Injuries (Rotowire), checked Dec 27, 2026 at 10:45 AM PT*
-- **Isaiah Jackson (F/C):** **GTD** (illness) — missed Sat, Dec 26 vs. Memphis; ESPN now lists him as a game-time decision for Sun, Dec 27 vs. Philadelphia. — *Source: ESPN Clippers Injuries (Rotowire), checked Dec 27, 2026 at 10:45 AM PT*
+- **Darius Garland (G):** **OUT** (left ankle sprain) for Sun, Dec 27 vs. Philadelphia; second straight missed game. — *Source: Law Murray (@LawMurrayTheNU) https://x.com/LawMurrayTheNU/status/2137294490998321579 (posted 1:08 PM PT) and Tomer Azarly (@TomerAzarly) https://x.com/TomerAzarly/status/2137299786818863151 (posted 1:29 PM PT); ESPN (Rotowire) still showed GTD when checked Dec 27, 2026 at 2:40 PM PT. Checked Dec 27, 2026 at 2:40 PM PT*
+- **Isaiah Jackson (F/C):** **OUT** (illness) for Sun, Dec 27 vs. Philadelphia. — *Source: Tomer Azarly https://x.com/TomerAzarly/status/2137299786818863151 (posted 1:29 PM PT), checked Dec 27, 2026 at 2:40 PM PT*
+- **Brandon Ingram (F):** **OUT** (heel management) for Sun, Dec 27 vs. Philadelphia. — *Source: Law Murray https://x.com/LawMurrayTheNU/status/2137294490998321579 (posted 1:08 PM PT); Tomer Azarly https://x.com/TomerAzarly/status/2137299786818863151; FantasyPros "Brandon Ingram (heel) ruled out Sunday", checked Dec 27, 2026 at 2:40 PM PT*
+- **Baba Miller (F):** **QUESTIONABLE** (right foot soreness) for Sun, Dec 27 vs. Philadelphia. — *Source: Law Murray https://x.com/LawMurrayTheNU/status/2137294490998321579 and Tomer Azarly https://x.com/TomerAzarly/status/2137299786818863151, checked Dec 27, 2026 at 2:40 PM PT*
 - **Bradley Beal (G):** **OUT** (right knee). — *Source: ESPN NBA Injuries (Rotowire), checked Dec 27, 2026 at 10:45 AM PT*
 - **Jordan Miller (G/F):** **OUT** (left rotator cuff surgery Aug 26; re-evaluated in six months). — *Source: ESPN NBA Injuries (Rotowire) / Law Murray (@LawMurrayTheNU), checked Dec 27, 2026 at 10:45 AM PT*
 - **Keaton Wagler (G):** **Active** — returned and started Sat, Dec 26 vs. Memphis (17 MIN, 5 PF). — *Source: ESPN box score, checked Dec 26, 2026 at 10:38 PM PT*
 - **Yanic Konan Niederhäuser (C):** **Active** — started Sat, Dec 26 vs. Memphis (14 MIN). — *Source: ESPN box score, checked Dec 26, 2026 at 10:38 PM PT*
 - **Zeke Nnaji (F/C):** Made Clippers debut Sat, Dec 26 vs. Memphis (7 MIN). — *Source: ESPN box score & Law Murray (@LawMurrayTheNU) https://x.com/LawMurrayTheNU/status/2137061570035564632, checked Dec 26, 2026 at 10:38 PM PT*
-- **Opponent note — Joel Embiid (PHI, C):** Upgraded from OUT to **DOUBTFUL** (left ankle sprain / bone bruise) for Sun, Dec 27 at LAC; Ariel Hukporti (PHI) remains OUT. — *Source: Sixers Wire (USA Today) injury report and X News summary, checked Dec 27, 2026 at 10:45 AM PT*
+- **Opponent note (PHI):** LeBron James **OUT** (low back injury management) — Source: Marc Stein (@TheSteinLine) https://x.com/TheSteinLine/status/2137293766478205410 (posted 1:05 PM PT); Joel Embiid remains **DOUBTFUL** (left ankle) — Source: Tomer Azarly https://x.com/TomerAzarly/status/2137299786818863151; Ariel Hukporti remains OUT (Sixers Wire, checked 10:45 AM PT). Checked Dec 27, 2026 at 2:40 PM PT.
 - **Active Roster Trade Status (Dec 16/17 Trade):** **Aaron Gordon** and **Zeke Nnaji** are active Clippers; **Rui Hachimura**, **Derrick Jones Jr.**, and **Kris Dunn** are with Denver. — *Source: ESPN box score, checked Dec 26, 2026 at 10:38 PM PT*
 - **Key Contract / Trade Deadline Note:** Brook Lopez ($9,187,500 expiring — *Source: Basketball Reference*); Aaron Gordon ($103.6M across 2026–27 through 2028–29 — *Source: HoopsHype*). NBA Trade Deadline: Thursday, Feb 11, 2027.
 
@@ -50,6 +52,7 @@
 
 ## 3. Confirmed News (With Source)
 
+- **Shorthanded finale vs. Philadelphia (Sun, Dec 27, 6:00 PM PT, Intuit Dome):** Brandon Ingram (heel management), Darius Garland (left ankle), and Isaiah Jackson (illness) are OUT; Baba Miller (right foot soreness) is QUESTIONABLE. It is the end of a five-game homestand and the second night of a back-to-back. For Philadelphia, LeBron James is OUT (low back injury management) and Joel Embiid is DOUBTFUL. (Sources: Law Murray https://x.com/LawMurrayTheNU/status/2137294490998321579; Tomer Azarly https://x.com/TomerAzarly/status/2137299786818863151; Marc Stein https://x.com/TheSteinLine/status/2137293766478205410; checked Dec 27, 2026 at 2:40 PM PT.)
 - **Lue / Cam Spencer double technicals (Dec 26):** Tyronn Lue and Memphis guard Cam Spencer were assessed double technical fouls during Memphis's 122–100 win; postgame Lue said "I can't remember" and Spencer said "no comment." (*Sources: Law Murray @LawMurrayTheNU https://x.com/LawMurrayTheNU/status/2137066618056491038 and https://x.com/LawMurrayTheNU/status/2137083851046543819; The Athletic via https://x.com/LawMurrayTheNU/status/2137097401223741879, checked Dec 27, 2026 at 6:30 AM PT*)
 - **Grizzlies 122, Clippers 100 (Sat, Dec 26, Intuit Dome):** Memphis led wire to wire after a 32–19 first quarter and a 68–47 halftime lead; Taylor Hendricks scored a career-high 23 off the bench and Cam Spencer had 20 PTS and 11 AST. Brandon Ingram led LA with 19, Baba Miller posted a 10-point, 10-rebound double-double, and Zeke Nnaji made his Clippers debut. LA falls to 6–24. (*Sources: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910194; Joey Linn @joeylinn_ https://x.com/joeylinn_/status/2137064348711567818; Law Murray @LawMurrayTheNU https://x.com/LawMurrayTheNU/status/2137065752444522556, checked Dec 26, 2026 at 10:38 PM PT*)
 - **Lineup change at halftime:** Tyronn Lue started Brook Lopez in the second half instead of Yanic Konan Niederhäuser. (*Source: Law Murray @LawMurrayTheNU https://x.com/LawMurrayTheNU/status/2137053193796513901*)
