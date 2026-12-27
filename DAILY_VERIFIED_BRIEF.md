@@ -1,8 +1,8 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Sunday, December 27, 2026 — 6:30 AM PT  
+**Last verified:** Sunday, December 27, 2026 — 10:45 AM PT  
 **Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, X beat writers, Tokchart)  
-**ElevenLabs status:** All Systems Operational (checked Dec 27, 2026 — 6:30 AM PT via status.elevenlabs.io); no ElevenLabs outage spotted  
+**ElevenLabs status:** All Systems Operational (checked Dec 27, 2026 — 10:45 AM PT via status.elevenlabs.io); no ElevenLabs outage spotted  
 
 ---
 
@@ -23,7 +23,7 @@
   - Sun, Dec 20 vs. Indiana Pacers — **L 132–124** (Intuit Dome)
 
 ### Next Game & Upcoming Schedule (All Times PT — ESPN Schedule, checked Dec 27, 2026 at 6:30 AM PT)
-- **Next Game:** **Sun, Dec 27, 2026 — 6:00 PM PT** vs. Philadelphia 76ers — **Home** (Intuit Dome; second night of a home back-to-back)
+- **Next Game:** **Sun, Dec 27, 2026 — 6:00 PM PT** vs. Philadelphia 76ers — **Home** (Intuit Dome; second night of a home back-to-back) (confirmed by @LAClippers game-day post, checked Dec 27, 2026 at 10:45 AM PT)
 - **Tue, Dec 29 — 4:00 PM PT:** @ Indiana Pacers (Away)
 - **Thu, Dec 31 — 12:00 PM PT:** @ Cleveland Cavaliers (Away)
 - **Fri, Jan 1 — 4:30 PM PT:** @ Toronto Raptors (Away)
@@ -35,14 +35,14 @@
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
 
-- **Darius Garland (G):** **Day-To-Day** (left ankle sprain) — ESPN status updated Dec 27; missed Sat, Dec 26 vs. Memphis. Official status for Sun, Dec 27 vs. Philadelphia not yet posted. — *Source: ESPN NBA Injuries (Rotowire), checked Dec 27, 2026 at 6:30 AM PT*
-- **Isaiah Jackson (F/C):** **OUT** (illness) — missed Sat, Dec 26 vs. Memphis; ESPN est. return Dec 27, official status for Sun vs. Philadelphia not yet posted. — *Source: ESPN NBA Injuries (Rotowire), checked Dec 27, 2026 at 6:30 AM PT*
-- **Bradley Beal (G):** **OUT** (right knee). — *Source: ESPN NBA Injuries (Rotowire), checked Dec 27, 2026 at 6:30 AM PT*
-- **Jordan Miller (G/F):** **OUT** (left rotator cuff surgery Aug 26; re-evaluated in six months). — *Source: ESPN NBA Injuries (Rotowire) / Law Murray (@LawMurrayTheNU), checked Dec 27, 2026 at 6:30 AM PT*
+- **Darius Garland (G):** **GTD** (left ankle sprain) — missed Sat, Dec 26 vs. Memphis. ESPN lists him GTD for Sun, Dec 27 vs. Philadelphia. — *Source: ESPN NBA Injuries (Rotowire), checked Dec 27, 2026 at 10:45 AM PT*
+- **Isaiah Jackson (F/C):** **GTD** (illness) — missed Sat, Dec 26 vs. Memphis; ESPN now lists him as a game-time decision for Sun, Dec 27 vs. Philadelphia. — *Source: ESPN Clippers Injuries (Rotowire), checked Dec 27, 2026 at 10:45 AM PT*
+- **Bradley Beal (G):** **OUT** (right knee). — *Source: ESPN NBA Injuries (Rotowire), checked Dec 27, 2026 at 10:45 AM PT*
+- **Jordan Miller (G/F):** **OUT** (left rotator cuff surgery Aug 26; re-evaluated in six months). — *Source: ESPN NBA Injuries (Rotowire) / Law Murray (@LawMurrayTheNU), checked Dec 27, 2026 at 10:45 AM PT*
 - **Keaton Wagler (G):** **Active** — returned and started Sat, Dec 26 vs. Memphis (17 MIN, 5 PF). — *Source: ESPN box score, checked Dec 26, 2026 at 10:38 PM PT*
 - **Yanic Konan Niederhäuser (C):** **Active** — started Sat, Dec 26 vs. Memphis (14 MIN). — *Source: ESPN box score, checked Dec 26, 2026 at 10:38 PM PT*
 - **Zeke Nnaji (F/C):** Made Clippers debut Sat, Dec 26 vs. Memphis (7 MIN). — *Source: ESPN box score & Law Murray (@LawMurrayTheNU) https://x.com/LawMurrayTheNU/status/2137061570035564632, checked Dec 26, 2026 at 10:38 PM PT*
-- **Opponent note — Joel Embiid (PHI, C):** ESPN injury table lists Embiid **OUT** (ankle; est. return Dec 29); the Dec 26 Rotowire note had him questionable for Sunday at LAC. — *Source: ESPN NBA Injuries, checked Dec 27, 2026 at 6:30 AM PT*
+- **Opponent note — Joel Embiid (PHI, C):** Upgraded from OUT to **DOUBTFUL** (left ankle sprain / bone bruise) for Sun, Dec 27 at LAC; Ariel Hukporti (PHI) remains OUT. — *Source: Sixers Wire (USA Today) injury report and X News summary, checked Dec 27, 2026 at 10:45 AM PT*
 - **Active Roster Trade Status (Dec 16/17 Trade):** **Aaron Gordon** and **Zeke Nnaji** are active Clippers; **Rui Hachimura**, **Derrick Jones Jr.**, and **Kris Dunn** are with Denver. — *Source: ESPN box score, checked Dec 26, 2026 at 10:38 PM PT*
 - **Key Contract / Trade Deadline Note:** Brook Lopez ($9,187,500 expiring — *Source: Basketball Reference*); Aaron Gordon ($103.6M across 2026–27 through 2028–29 — *Source: HoopsHype*). NBA Trade Deadline: Thursday, Feb 11, 2027.
 
