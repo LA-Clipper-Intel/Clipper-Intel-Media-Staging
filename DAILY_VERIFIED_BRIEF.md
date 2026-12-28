@@ -1,8 +1,8 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Sunday, December 27, 2026 — 10:45 PM PT  
-**Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, X beat writers, Tokchart)  
-**ElevenLabs status:** All Systems Operational (checked Dec 27, 2026 — 10:45 PM PT via status.elevenlabs.io); no ElevenLabs outage spotted  
+**Last verified:** Monday, December 28, 2026 — 6:45 AM PT  
+**Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, NBA.com, X beat writers, Tokchart)  
+**ElevenLabs status:** All Systems Operational (checked Dec 28, 2026 — 6:44 AM PT via status.elevenlabs.io); no ElevenLabs outage spotted  
 
 ---
 
@@ -11,7 +11,7 @@
 ### Last Game
 - **Date / Matchup:** Sun, Dec 27, 2026 — Philadelphia 76ers at LA Clippers (Intuit Dome, Inglewood, CA)
 - **Final Score:** 76ers 119, Clippers 117 (**L**). Quarters PHI 34-27-28-30, LAC 30-28-27-32. FG: PHI 43-86 (50.0%), 19-41 3PT; LAC 40-91 (44.0%), 20-46 3PT; LAC 10 TO. Jalen Pickett gave LA a 97-95 lead with 8:00 left (Tomer Azarly https://x.com/TomerAzarly/status/2137396936059805722); Embiid went 4-for-4 at the line in the final minute (Bleacher Report). — *Sources: NBA.com box score https://www.nba.com/game/phi-vs-lac-0022600456/box-score and ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910205, checked Dec 27, 2026 at 10:45 PM PT*
-- **Current Record:** **6–25** (5–11 Home, 1–14 Away, **L2**) — *Source: Joey Linn https://x.com/joeylinn_/status/2137404780553322587 + NBA.com box score, checked 10:45 PM PT*
+- **Current Record:** **6–25** (5–11 Home, 1–14 Away, **L2**, 1–9 last 10) — **14th in the West**, 20.5 GB of No. 1 San Antonio; only Sacramento (4–26) is below LA in the West — *Source: ESPN conference standings https://www.espn.com/nba/standings/_/group/conference + ESPN Clippers schedule, checked Dec 28, 2026 at 6:40 AM PT*
 - **Top 3 Clippers Lines (Dec 27 fixed-date box score — NBA.com):**
   1. **Brook Lopez:** 21 PTS, 9 REB, 2 AST (6-11 FG, 6-10 3PT, 3-4 FT, 34 MIN, +7)
   2. **Keaton Wagler:** 19 PTS, 5 REB, 5 AST (6-17 FG, 4-8 3PT, 3-4 FT, 24 MIN, +16)
@@ -22,17 +22,21 @@
   - Wed, Dec 23 vs. Golden State Warriors — **W 114–109** (Intuit Dome; snapped 8-game losing streak)
   - Mon, Dec 21 vs. Denver Nuggets — **L 126–88** (Intuit Dome)
 
-### Next Game & Upcoming Schedule (All Times PT)
+### Next Game & Upcoming Schedule (All Times PT — verified vs. ESPN Clippers schedule https://www.espn.com/nba/team/schedule/_/name/lac/la-clippers, checked Dec 28, 2026 at 6:40 AM PT)
 - **Next Game:** **Tue, Dec 29, 2026 — 4:00 PM PT** @ Indiana Pacers (Away) — start of six-game road trip
 - **Thu, Dec 31 — 12:00 PM PT:** @ Cleveland Cavaliers (Away)
 - **Fri, Jan 1 — 4:30 PM PT:** @ Toronto Raptors (Away)
-- **Sun, Jan 3 — 4:00 PM PT:** @ Washington Wizards (Away)
+- **Sun, Jan 3 — 4:00 PM PT:** @ Washington Wizards (Away; MNMT)
 - **Tue, Jan 5 — 4:00 PM PT:** @ Orlando Magic (Away)
 - **Thu, Jan 7 — 5:00 PM PT:** @ Milwaukee Bucks (Away)
+- **Sat, Jan 9 — 7:30 PM PT:** vs. Boston Celtics (Home, Intuit Dome) — road trip ends
+- **Mon, Jan 11 — 7:30 PM PT:** vs. Los Angeles Lakers (Home, Intuit Dome)
 
 ---
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
+
+- **Status check (Dec 28, 6:40 AM PT):** ESPN Clippers injury page (https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers) still lists Baba Miller, Isaiah Jackson, Brandon Ingram, Darius Garland, Bradley Beal, and Jordan Miller as OUT, with notes from the Dec 27 game. No official injury report for Tue, Dec 29 @ Indiana had been posted as of 6:40 AM PT. No new Clippers roster moves found. — *Source: ESPN Clippers injuries, checked Dec 28, 2026 at 6:40 AM PT*
 
 - **Darius Garland (G):** **was OUT Dec 27** (left ankle sprain) vs. Philadelphia; listed **day-to-day** and traveling on the upcoming road trip. Inactive for LAC Dec 27. — *Source: NBA.com box score, checked Dec 27, 2026 at 10:45 PM PT; Joey Linn https://x.com/joeylinn_/status/2137341266795102427 (posted 4:14 PM PT); Tomer Azarly https://x.com/TomerAzarly/status/2137340725931200607 (posted 4:11 PM PT)*
 - **Isaiah Jackson (F/C):** **was OUT Dec 27** (illness) vs. Philadelphia; participated in 5-on-5 scrimmages Dec 27 and is traveling on the road trip. Inactive for LAC Dec 27. — *Source: NBA.com box score, checked Dec 27, 2026 at 10:45 PM PT; Tomer Azarly https://x.com/TomerAzarly/status/2137340725931200607 (posted 4:11 PM PT)*
@@ -65,6 +69,8 @@
 
 ## 4. Rumors (Do Not Treat as Confirmed)
 
+- **Lakers interest in Brook Lopez (REPORTED, NOT CONFIRMED):** Lakers fan account @CourtsideLaker posted Dec 27, citing Bleacher Report, that the Lakers are prioritizing a Lopez trade and the Clippers want a first-round pick (https://x.com/CourtsideLaker/status/2137262930714321180). @capcourtapp says SI's Chris Mannix floated Lopez to the Lakers (https://x.com/capcourtapp/status/2137399388473307261). We did not verify the primary B/R or SI reports. No deal exists.
+
 - **Lopez/Strus draft-pick market (REPORTED, NOT A CONFIRMED MOVE):** Marc Stein's Dec 27 Late Night NBA Intel reports the Clippers are trying to accumulate draft picks by moving Brook Lopez and Max Strus (via Underdog NBA https://x.com/UnderdogNBA/status/2137396322277716297; Stein https://x.com/TheSteinLine/status/2137394904884195457). No trade agreed — do not treat as confirmed.
 - **Fake / Unconfirmed Mikal Bridges trade post (DO NOT USE):** Unverified account @NbaTradeWire posted on Dec 26 claiming the Knicks agreed to trade Mikal Bridges to the Clippers for Max Strus, Brook Lopez, and a 1st-round pick (https://x.com/NbaTradeWire/status/2136816986613334344). No credible NBA insider or beat writer has reported this — **unconfirmed / fake trade bait**.
 - **Aaron Gordon trade-flip chatter (UNCONFIRMED):** Aggregator @TheBigLead posted Dec 25 citing HoopsHype's Michael Scotto that the Clippers are looking to trade Aaron Gordon ahead of the Feb 11 deadline after acquiring him Dec 16 from Denver. No primary HoopsHype report was independently verified — **do not treat as confirmed news**.
@@ -80,32 +86,38 @@
 - **Never repeat or treat as real the @NbaTradeWire Mikal Bridges trade post**, the secondhand Aaron Gordon flip rumor (@TheBigLead citing Scotto), or the Chris Mannix "everyone except Wagler available / Garland to Memphis" rumor.
 - **Never speculate on a concussion diagnosis or long-term timeline for Yanic Konan Niederhäuser or Darius Garland** beyond the officially confirmed descriptions (Garland is officially OUT Dec 26 with a left ankle sprain; Niederhäuser is off the Dec 26 injury report after Wednesday's head injury).
 - **Never cite the Dec 26 Memphis loss as the last game or 6–24 as the current record** (last game is the Dec 27 119–117 loss to Philadelphia; record is 6–25).
-- **Never report a Lopez or Strus trade as done** — only Stein's reported pick-accumulation effort exists as of Dec 27, 10:45 PM PT.
+- **Never say the Clippers delayed opening their locker room on Dec 27.** Tomer Azarly's 40–50 minute locker-room delay posts were about the **76ers** locker room (https://x.com/TomerAzarly/status/2137414586995548269), and no reason was given.
+- **Never post fan-made or Grok-made trade ideas as reports**, such as Lopez for Jaden Hardy and seconds or Lopez for Collin Sexton.
+- **Never report a Lopez or Strus trade as done** — only Stein's reported pick-accumulation effort and unverified Lakers-interest chatter exist as of Dec 28, 6:45 AM PT.
 - **Never take personal jabs at ownership or repeat unsourced/sensational legal claims** (Clippers PR / Cooper Dzierzanowski is reviewing accounts for a Tier 2 credential).
 
 ---
 
 ## 6. Trending X Fan Debates & Saturday Mailbag Questions
 
-### Trending X Fan Debates (Dec 27–28, 2026)
-1. **Keaton Wagler's best start — this is why you keep starting him**
-   - *Context:* Wagler started Dec 27 and posted 19 PTS, 5 REB, 5 AST, +16 in 24 MIN (NBA.com box score), with clutch minutes. Joey Linn called it his best NBA start (https://x.com/joeylinn_/status/2137416114380702100).
-   - *Suggested angle:* This is why you keep starting him.
-2. **Brook Lopez trade value after 21/9 and six 3s amid Stein's report**
-   - *Context:* Lopez scored 21 PTS and 9 REB and went 6-10 from 3PT (NBA.com). Marc Stein reported the Clippers are trying to accumulate draft picks by moving Lopez and Max Strus (Stein https://x.com/TheSteinLine/status/2137394904884195457; Underdog NBA https://x.com/UnderdogNBA/status/2137396322277716297). No trade agreed.
-   - *Suggested angle:* Sell high for picks vs. keep the vet mentor.
-3. **Ty Lue vs. Cam Spencer double tech — fire or frustration?**
-   - *Context:* Lue and Spencer got double techs mid-blowout; Lue: "I can't remember," Spencer: "no comment" (Law Murray https://x.com/LawMurrayTheNU/status/2137066618056491038). Spencer finished 20 PTS, 11 AST, 0 TO (ESPN box score).
-   - *Suggested angle:* A coach getting T'd up while down 20 on a 6–24 team means he hasn't checked out — that matters for a locker room full of 19-to-22-year-olds.
-4. **Lottery watch at 6–25**
-   - *Context:* LA is 6–25 after the Dec 27 loss to Philadelphia (Joey Linn https://x.com/joeylinn_/status/2137404780553322587 + NBA.com box score). 2026 draft-prospect chatter is rising (e.g., https://x.com/TyrellD8310/status/2137190033748824240).
-   - *Suggested angle:* Development over desperation: Wagler, Baba Miller, Niederhäuser minutes plus the Cleveland 2031 first is the real long game.
+### Trending X Fan Debates (Dec 28, 2026 — morning)
+1. **Wagler's breakout start: lock him in at PG once Garland is back?**
+   - *Context:* In the Dec 27 fixed-date box score (NBA.com), Wagler had 19 PTS, 5 REB, 5 AST, 4-8 3PT, +16 in 24 MIN and played clutch minutes (Joey Linn https://x.com/joeylinn_/status/2137406558443307185). @FirstFourNBA's Wagler clip is getting shared (https://x.com/FirstFourNBA/status/2137530104808882433).
+   - *Suggested angle:* +16 in a two-point loss. Give the 19-year-old the keys on the six-game road trip and don't take them back.
+2. **Lopez to the Lakers? Crosstown sell-high debate**
+   - *Context:* Lopez had 21 PTS and 9 REB and went 6-10 from three (NBA.com). Lakers fans keep linking him to the Lakers (unverified B/R citation via https://x.com/CourtsideLaker/status/2137262930714321180). Clippers fans like @_CamIAm are asking why LA wants "the whole world" for him (https://x.com/_CamIAm/status/2137533102968705152).
+   - *Suggested angle:* If you're helping your co-tenant contend, it costs a first. No discount for the hallway. (Label it as a rumor.)
+3. **"Philly barely beat a shorthanded Clippers team": the pride narrative**
+   - *Context:* PHI needed 39 from Maxey to win 119–117 while LA was missing Garland, Ingram, Jackson, and Baba Miller (NBA.com box score). The take is everywhere, for example https://x.com/ImDom_X/status/2137546557171892545 and https://x.com/Blackmartian333/status/2137555510828113937.
+   - *Suggested angle:* Nine guys and a rookie took a 21–11 team to the final possession. The fight is real, even at 6–25.
+4. **Aaron Gordon as a point forward**
+   - *Context:* Gordon had 13 PTS, 7 REB, and 7 AST on 4-15 FG Dec 27 (NBA.com). Joey Linn: "struggled shooting, but had some nice moments as a point forward" (https://x.com/joeylinn_/status/2137406558443307185).
+   - *Suggested angle:* Gordon's passing is a real development lever for Wagler. The jumper has to show up on the road trip.
+5. **Lottery watch at 6–25 (14th in the West)**
+   - *Context:* ESPN standings, checked 6:40 AM PT: LA is ahead of only Sacramento (4–26) in the West. The six-game road trip starts Tue at Indiana (LA is 1–14 on the road).
+   - *Suggested angle:* Development over desperation. Wagler, Baba Miller, and Niederhäuser minutes, plus the Cleveland 2031 first.
 
-### Saturday Mailbag Questions & Callout Angles (Dec 27–28)
+### Saturday Mailbag Questions & Callout Angles (Dec 28)
 - **Top Mailbag Questions to Pull:**
-  1. Should LA move Lopez and Strus for picks before the Feb 11 deadline?
-  2. Has Wagler earned locked-in starter minutes for the road trip?
-- **Callout angle (save for Fri/Sat):** "Lottery or pride?" — ask Clipper Nation what they want from the six-game road trip (Dec 29–Jan 7).
+  1. Would you trade Lopez to the Lakers for seconds, or hold out for a first?
+  2. When Garland returns, does Wagler stay in the starting five?
+  3. Is Gordon's point-forward role worth keeping past the deadline?
+- **Callout angle (save for Fri/Sat):** "Road-trip report card": ask Clipper Nation to grade the six-game trip (Dec 29–Jan 7) and send their deadline wish lists.
 
 ---
 *Maintained by Clipper Intel — X & Breaking Radar.*
