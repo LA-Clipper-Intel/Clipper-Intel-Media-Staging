@@ -1,6 +1,6 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Wednesday, December 30, 2026 — 6:45 AM PT  
+**Last verified:** Wednesday, December 30, 2026 — 2:40 PM PT  
 **Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, NBA.com, X beat writers, Tokchart)  
 **ElevenLabs status:** All Systems Operational, no outage spotted (checked Dec 30, 2026 — 6:37 AM PT via status.elevenlabs.io)  
 
@@ -37,7 +37,9 @@
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
 
-- **Status check (Dec 30, 6:38 AM PT):** No official Clippers injury report for Dec 31 @ CLE found yet. ESPN Clippers injuries page lists Darius Garland (ankle) GTD (last note Dec 29: ruled out at Indiana), Bradley Beal (knee) GTD, Jordan Miller OUT (rotator cuff surgery Aug 26, re-eval in six months). No new Clippers roster moves found in beat-writer X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation) as of 6:35 AM PT Dec 30. — *Sources: ESPN https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers, checked Dec 30, 2026 at 6:38 AM PT*
+- **Official NBA injury report for Thu, Dec 31 @ CLE (12:00 PM PT / 3:00 PM ET), checked Dec 30, 2026 at 2:36 PM PT:** Darius Garland — Questionable (left ankle sprain; upgraded from Out); Keaton Wagler — Questionable (left shoulder soreness; new addition); Baba Miller — Questionable (right foot injury management); Bradley Beal — Out; Jordan Miller — Out (surgery); Nick Martinelli — Out (G League – Two-Way). Isaiah Jackson removed from the report (previously listed Available, illness). ESPN's Clippers injuries page (checked 2:36 PM PT) still shows Garland GTD, Beal OUT, Jordan Miller OUT. — *Sources: NBA official injury report https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_30PM.pdf (also in the 04:30 PM ET report), checked Dec 30, 2026 at 2:36 PM PT; ESPN https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers, checked Dec 30, 2026 at 2:36 PM PT; Dan Cunningham (Garland) https://x.com/RealDCunningham (posted Dec 30, 1:57 PM PT)*
+
+- **Status check (Dec 30, 6:38 AM PT) — SUPERSEDED:** No official Clippers injury report for Dec 31 @ CLE found yet. ESPN Clippers injuries page lists Darius Garland (ankle) GTD (last note Dec 29: ruled out at Indiana), Bradley Beal (knee) GTD, Jordan Miller OUT (rotator cuff surgery Aug 26, re-eval in six months). No new Clippers roster moves found in beat-writer X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation) as of 6:35 AM PT Dec 30. — *Sources: ESPN https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers, checked Dec 30, 2026 at 6:38 AM PT*
 
 - **Status check (Dec 29, 6:45 PM PT):** Darius Garland (left ankle sprain, listed **DOUBTFUL**) did not play Dec 29 @ IND (absent from ESPN box score, checked 6:45 PM PT). Isaiah Jackson and Baba Miller were **AVAILABLE** off the bench (Tomer Azarly https://x.com/TomerAzarly/status/2138056894111789095, posted 3:37 PM PT); Miller played 19 MIN, Jackson DNP-Coach's Decision. Bradley Beal (knee) and Jordan Miller (left rotator cuff surgery) remain **OUT**. Nick Martinelli is **OUT** (Tomer Azarly, Dec 28, 2:03 PM PT). No new Clippers roster moves found in beat-writer X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation) as of 6:42 PM PT Dec 29. — *Sources: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213, checked Dec 29, 2026 at 6:45 PM PT; Tomer Azarly https://x.com/TomerAzarly/status/2138056894111789095 (posted 3:37 PM PT); Tomer Azarly https://x.com/TomerAzarly/status/2137670704531394890*
 
@@ -63,6 +65,7 @@
 
 ## 3. Confirmed News (With Source)
 
+- **Dec 30 — Clippers injury report for Dec 31 @ Cleveland: Darius Garland (left ankle sprain) upgraded from Out to Questionable; Keaton Wagler (left shoulder soreness) and Baba Miller (right foot injury management) Questionable; Isaiah Jackson removed; Beal, Jordan Miller, Nick Martinelli Out.** Garland would face Cleveland for the first time since the Cavaliers traded him to LA last February. — NBA official injury report (checked 2:36 PM PT Dec 30) https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_30PM.pdf
 - **Dec 29 postgame, Keaton Wagler on the 4th-quarter collapse:** "We got stagnant super early in the fourth quarter. Probably when there was like eight or nine minutes left. Just kinda went into ISO ball." — Joey Linn https://x.com/joeylinn_/status/2138126679897997657 (posted Dec 29, 8:14 PM PT)
 - **Dec 29: Clippers blew a 23-point lead in a 120-118 loss at Indiana; LA is 6-26** (Joey Linn https://x.com/joeylinn_/status/2138101775899205645; ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213, checked Dec 29, 2026 at 6:45 PM PT).
 - **Dec 29, 2026 — Darius Garland (left ankle sprain) downgraded to DOUBTFUL for tonight @ Indiana (4:00 PM PT); Isaiah Jackson and Baba Miller upgraded to PROBABLE (Clippers official injury report via Law Murray, 9:39 AM PT, and Tomer Azarly, 9:57 AM PT).** Law Murray https://x.com/LawMurrayTheNU/status/2137966666269266180; Tomer Azarly https://x.com/TomerAzarly/status/2137971378024571150.
@@ -83,6 +86,8 @@
 
 ## 4. Rumors (Do Not Treat as Confirmed)
 
+- **Aaron Gordon trade interest (Dec 30):** The Athletic's Sam Amick reported, citing league sources, that Aaron Gordon would be "very open" to a trade to a playoff team before the deadline; reporting also notes his contract could complicate a deal. This is reporting on a player's openness, not a trade or trade request. — Hoops Rumors https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html ; Sam Amico/Hoops Wire via https://x.com/AmicoHoops (posted Dec 30, 1:50 PM PT); RealGM https://basketball.realgm.com/wiretap/289140/Aaron-Gordon-Open-To-Being-Traded-To-Playoff-Team
+
 - **Overnight check (Dec 30, 6:45 AM PT):** No new credible rumors overnight. Existing rumor items below remain unconfirmed.
 
 - **Lakers–Clippers "exploratory" Lopez talks (REPORTED BY UNVERIFIED ACCOUNTS):** @esidery posted Dec 28 that the Lakers and Clippers engaged in exploratory trade talks involving Brook Lopez (https://x.com/esidery/status/2137677239982469436), and @prescottnba claimed mutual interest with the Clippers eyeing Cameron Carr (https://x.com/prescottnba/status/2137601203844309423). Neither claim was confirmed by Shams, Stein, Law Murray, Tomer Azarly, or Joey Linn as of Dec 29, 6:34 AM PT. No deal exists.
@@ -97,7 +102,8 @@
 
 ## 5. Do Not Use (Banned / Failed-Verification Items)
 
-- **Never report Garland as in or out for Dec 31 @ CLE until the official injury report is posted.**
+- **Do not call Aaron Gordon's situation a trade request or a done deal; as of Dec 30, 2:40 PM PT it is Sam Amick's report that he is open to a trade.**
+- **Garland is officially Questionable for Dec 31 @ CLE (NBA injury report, checked Dec 30, 2:36 PM PT); do not report him as in or out until the team rules him in/out.**
 - **Never treat fan mock trades as reports (e.g., @SleeperClippers' Sabonis + two 2nds for Ingram + Gradey Dick, Dec 29).**
 - **Never say the Clippers have no Toronto picks, or that they still own their own 2030–2033 first-round picks.** Verified: in the Kawhi Leonard trade (official Sept. 2026), the Clippers received Toronto's first-round picks in 2031 and 2033, second-round picks in 2030 and 2033, and a 2027 first-round pick swap (NBA.com official release https://www.nba.com/news/raptors-clippers-kawhi-leonard-trade). The NBA's Sept. 2, 2026 penalties forfeit one Clippers first-round pick in each draft from 2029 through 2033 (NBA Communications https://pr.nba.com/nba-investigation-clippers-kawhi-leonard/; Reuters https://www.reuters.com/sports/clippers-forfeit-five-draft-picks-fined-30-million-after-leonard-probe-2026-09-02/). The forfeited 2030–2033 picks are the Clippers' own, and the Toronto 2031 and 2033 firsts were not affected (USA Today, Sept. 14, 2026 https://www.usatoday.com/story/sports/nba/clippers/2026/09/14/kawhi-leonard-raptors-trade-clippers-official/91652490007/; CBS Sports https://www.cbssports.com/nba/news/whats-next-kawhi-leonard-clippers-five-lingering-questions/). — *Checked Dec 30, 2026 at 1:50 PM PT*
 - **Never cite 6–25 as the current record (record is 6–26 after the Dec 29 loss at Indiana).**
