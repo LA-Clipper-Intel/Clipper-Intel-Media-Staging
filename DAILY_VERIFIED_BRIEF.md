@@ -125,18 +125,28 @@
 1. **Blown leads / 4th-quarter ISO ball**
    - *Context:* Per Tomer Azarly, 4th time this season LA led by 15+ and lost (12/29 @IND +19 listed by him, 11/4 Heat, 12/2 Wolves, 12/13 @Spurs) https://x.com/TomerAzarly/status/2138107717076345011 ; per Law Murray, LA has lost 10 games this season after leading by more than 10 https://x.com/LawMurrayTheNU/status/2138115036170289495 ; per Tomer Azarly, season point differential by quarter: Q1 -15, Q2 +20, Q3 -124 (worst in NBA), Q4 -118 (3rd worst) https://x.com/TomerAzarly/status/2138105695329518027 . Keaton Wagler postgame: "We got stagnant super early in the fourth quarter. Probably when there was like eight or nine minutes left. Just kinda went into ISO ball." — Joey Linn https://x.com/joeylinn_/status/2138126679897997657
    - *Suggested angle:* It's not talent, it's late-game shot creation going stagnant; run the "blueprint" Ty Lue described after the Philly game — ball movement, let Wagler and Baba touch it in the 4th.
+   - *Suggested hook:* "Up 23 in Indy. Lost by 2. That's the 4th time this season we've blown a 15+ point lead."
+   - *Pillar:* Game day/stats
 2. **Brandon Ingram as closer**
    - *Context:* Per Joey Linn, Brandon Ingram played a team-high 35 MIN (7/19 FG, 0/4 3PT, 0/5 in the 4th) and LA has lost his 450 minutes by 102 points this season https://x.com/joeylinn_/status/2138103318392266856
    - *Suggested angle:* Real basketball case to stagger him and close with movement; deadline value question.
+   - *Suggested hook:* "Brandon Ingram went 0-for-5 in the 4th, and the 19-year-old rookie explained exactly why."
+   - *Pillar:* Game day/stats
 3. **The rookie duo, Wagler + Baba Miller**
    - *Context:* Wagler 21 PTS, 4-6 3PT at IND; Baba Miller 19 PTS on 7-9 off the bench at IND (ESPN). Joey Linn: "truly promising rookie duo" https://x.com/joeylinn_/status/2138110970149114000
    - *Suggested angle:* Give the kids crunch-time reps in a lost season.
+   - *Suggested hook:* "Best part of a 6–26 season? Two rookies just combined for 40 in Indiana."
+   - *Pillar:* Rebuild
 4. **"Fire Ty Lue" fan chatter after 6–26**
    - *Context:* LA is 6–26 (.188), 14th in the West, L3, 1–9 in last 10 (ESPN standings, checked Dec 30, 2026 at 6:38 AM PT).
    - *Suggested angle:* Critique schemes and rotations, no personal jabs.
+   - *Suggested hook:* "Before you yell 'fire Lue,' look at the 3rd-quarter number: -124, worst in the NBA."
+   - *Pillar:* Game day/stats
 5. **Deadline sell-off (trade Gordon/Ingram talk from fans)**
    - *Context:* Fan deadline talk around Gordon and Ingram; NBA Trade Deadline is Thursday, Feb 11, 2027. Stein has reported a Lopez/Strus pick-accumulation effort (see Rumors); no deal exists.
    - *Suggested angle:* What's a fair return; follows THE SELL-OFF Ep. 2 (Lopez).
+   - *Suggested hook:* "The trade-deadline question nobody in Clipper Nation wants to answer: do you move Gordon and Ingram?"
+   - *Pillar:* Rebuild
 
 ### Saturday Mailbag Questions & Callout Angles (Dec 30)
 - **Top Mailbag Questions to Pull:**
