@@ -127,26 +127,47 @@
    - *Suggested angle:* It's not talent, it's late-game shot creation going stagnant; run the "blueprint" Ty Lue described after the Philly game — ball movement, let Wagler and Baba touch it in the 4th.
    - *Suggested hook:* "Up 23 in Indy. Lost by 2. That's the 4th time this season we've blown a 15+ point lead."
    - *Pillar:* Game day/stats
+   - *Hook type:* Twist — source: Tomer Azarly https://x.com/TomerAzarly/status/2138107717076345011; Law Murray (23-point lead) https://x.com/LawMurrayTheNU/status/2138101888545698234
 2. **Brandon Ingram as closer**
    - *Context:* Per Joey Linn, Brandon Ingram played a team-high 35 MIN (7/19 FG, 0/4 3PT, 0/5 in the 4th) and LA has lost his 450 minutes by 102 points this season https://x.com/joeylinn_/status/2138103318392266856
    - *Suggested angle:* Real basketball case to stagger him and close with movement; deadline value question.
    - *Suggested hook:* "Brandon Ingram went 0-for-5 in the 4th, and the 19-year-old rookie explained exactly why."
    - *Pillar:* Game day/stats
+   - *Hook type:* Surprising number — source: Joey Linn https://x.com/joeylinn_/status/2138103318392266856; Wagler quote via Joey Linn https://x.com/joeylinn_/status/2138126679897997657
 3. **The rookie duo, Wagler + Baba Miller**
    - *Context:* Wagler 21 PTS, 4-6 3PT at IND; Baba Miller 19 PTS on 7-9 off the bench at IND (ESPN). Joey Linn: "truly promising rookie duo" https://x.com/joeylinn_/status/2138110970149114000
    - *Suggested angle:* Give the kids crunch-time reps in a lost season.
    - *Suggested hook:* "Best part of a 6–26 season? Two rookies just combined for 40 in Indiana."
    - *Pillar:* Rebuild
+   - *Hook type:* Surprising number — source: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213
 4. **"Fire Ty Lue" fan chatter after 6–26**
    - *Context:* LA is 6–26 (.188), 14th in the West, L3, 1–9 in last 10 (ESPN standings, checked Dec 30, 2026 at 6:38 AM PT).
    - *Suggested angle:* Critique schemes and rotations, no personal jabs.
    - *Suggested hook:* "Before you yell 'fire Lue,' look at the 3rd-quarter number: -124, worst in the NBA."
    - *Pillar:* Game day/stats
+   - *Hook type:* Contrarian take — source: Tomer Azarly https://x.com/TomerAzarly/status/2138105695329518027
 5. **Deadline sell-off (trade Gordon/Ingram talk from fans)**
    - *Context:* Fan deadline talk around Gordon and Ingram; NBA Trade Deadline is Thursday, Feb 11, 2027. Stein has reported a Lopez/Strus pick-accumulation effort (see Rumors); no deal exists.
    - *Suggested angle:* What's a fair return; follows THE SELL-OFF Ep. 2 (Lopez).
    - *Suggested hook:* "The trade-deadline question nobody in Clipper Nation wants to answer: do you move Gordon and Ingram?"
    - *Pillar:* Rebuild
+   - *Hook type:* Question — source: fan debate, e.g. @chdatguy https://x.com/chdatguy/status/2138103192571527306
+
+### What Fans Are Asking on X (Dec 30, 2026 — checked 1:55 PM PT)
+*Real fan questions, quoted in the fans' own words. These are fan posts, not reports.*
+1. "My three untouchables on the Clippers: Keaton Wagler, Baba Miller, Yanic Konan Niederhauser … Who are yours?" — @clippers_hit https://x.com/clippers_hit/status/2138138035443155044
+2. "Would you take a chance on Sabonis?" (fan mock trade: Ingram + Gradey Dick to Sacramento for Domantas Sabonis + two 2nds; fan-made, not a report) — @SleeperClippers https://x.com/SleeperClippers/status/2138133134940262522
+3. "What would you want back for him?" (about Aaron Gordon; the post cites Sam Amick, which we have not verified) — @clippers_hit https://x.com/clippers_hit/status/2138107818934751618
+4. "CLIPPERS HOW DO U THROW ANOTHER 20 PT LEAD." — @Infernap3 https://x.com/Infernap3/status/2138102239332012513
+5. "What would y'all think about the Clippers signing DeRozan??" (Dec 28) — @Kapachzilla https://x.com/Kapachzilla/status/2137708531503829374
+
+### Real Fan Takes & Mailbag Candidates (Dec 30, 2026)
+*Fan opinions, not reports. Quote them as fan takes.*
+1. "Keaton Wagler and Baba Miller combined tonight for: 40 points 8 rebounds 3 assists. The Clippers future is in good hands" — @SleeperClippers https://x.com/SleeperClippers/status/2138108495690072189
+2. "Clippers lose because they don't play Wagler, Baba and Yanic together to close the game" — @Raiderswmarcos https://x.com/Raiderswmarcos/status/2138104024134205914
+3. "Clippers barely gave Wagler the ball in the 2nd half, after a great first half … Baba should've closed the game over Sanders." — @ryantheballer8 https://x.com/ryantheballer8/status/2138100536574652897
+4. "I've been saying since pre-season that Keaton Wagler will probably be the Clippers best player by the end of the season." — @theplayereffect https://x.com/theplayereffect/status/2138352626454720535
+5. "The Clippers should start having buyout talks with Brandon Ingram." — @213Clipset https://x.com/213Clipset/status/2138341835886199281
 
 ### Saturday Mailbag Questions & Callout Angles (Dec 30)
 - **Top Mailbag Questions to Pull:**
