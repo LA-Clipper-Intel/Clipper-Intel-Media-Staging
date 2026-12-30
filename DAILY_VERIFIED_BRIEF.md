@@ -1,8 +1,8 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Tuesday, December 29, 2026 — 6:45 PM PT  
+**Last verified:** Wednesday, December 30, 2026 — 6:45 AM PT  
 **Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, NBA.com, X beat writers, Tokchart)  
-**ElevenLabs status:** All Systems Operational, no outage spotted (checked Dec 29, 2026 — 6:29 AM PT via status.elevenlabs.io)  
+**ElevenLabs status:** All Systems Operational, no outage spotted (checked Dec 30, 2026 — 6:37 AM PT via status.elevenlabs.io)  
 
 ---
 
@@ -12,18 +12,20 @@
 - **Date / Matchup:** Tue, Dec 29, 2026 — LA Clippers at Indiana Pacers (Gainbridge Fieldhouse, Indianapolis, IN)
 - **Final Score:** Pacers 120, Clippers 118 (**L**). Quarters LAC 30-37-30-21, IND 30-18-32-40. FG: LAC 42-89 (47%), 14-40 3PT, 20-22 FT, 12 TO; IND 45-89 (51%), 14-30 3PT, 16-20 FT. LA led by 23 and lost; per Law Murray, the 3rd time this season the Clippers lost a game they led by more than 20 (https://x.com/LawMurrayTheNU/status/2138101888545698234), Pacers outscored LA 40-21 in the 4th. Indiana wins the season series 2-0. Officials: Curtis Blair, Sean Corbin, Evan Scott (ESPN). — *Source: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213, checked Dec 29, 2026 at 6:45 PM PT*
 - **Current Record:** **6–26** (1–15 Away), **L3** — *Source: ESPN box score/scoreboard, checked Dec 29, 2026 at 6:45 PM PT*
+- **Standings:** 14th in the West, 6–26 (.188), 21.5 GB of 1st-place San Antonio (29–6); 5–11 home, 1–15 away, L3, 1–9 in last 10; conference 5–19; avg point differential -7.6. Sacramento (4–27) is 15th. — *Source: ESPN standings https://www.espn.com/nba/standings, checked Dec 30, 2026 at 6:38 AM PT*
 - **Top 3 Clippers Lines (Dec 29 fixed-date box score — ESPN):**
   1. **Aaron Gordon:** 21 PTS, 10 REB, 1 AST (8-16 FG, 1-4 3PT, 4-4 FT, 29 MIN, -9)
   2. **Keaton Wagler:** 21 PTS, 3 REB, 1 AST (6-9 FG, 4-6 3PT, 5-5 FT, 29 MIN, +2)
   3. **Baba Miller:** 19 PTS, 5 REB, 2 AST (7-9 FG, 1-3 3PT, 4-6 FT, 19 MIN off bench, -1)
 - **Other Notable Dec 29 Lines (ESPN):** Brandon Ingram 18 PTS, 4 REB, 6 AST (7-19 FG, 0-4 3PT); Max Strus 14 PTS (4-7 3PT); Jalen Pickett 7 PTS, 6 AST; Kobe Sanders 6 PTS; Yanic Konan Niederhäuser 6 PTS, 7 REB, 2 BLK; Brook Lopez 3 PTS, 7 REB, 2 BLK; Gradey Dick 3 PTS. DNP-Coach's Decision: Zeke Nnaji, Isaiah Jackson, Cam Christie. Darius Garland did not play. Clippers starters: Ingram, Gordon, Lopez, Sanders, Wagler (Tomer Azarly https://x.com/TomerAzarly/status/2138056789707174352). IND: Pascal Siakam 26 PTS (11-16 FG); Kelly Oubre Jr. 19; Obi Toppin 18; Ivica Zubac 11 PTS, 11 REB. Indiana is 15-18 (ESPN).
+- **Postgame notes (Dec 29):** Per Tomer Azarly, 4th time this season LA led by 15+ and lost (12/29 @IND +19 listed by him, 11/4 Heat, 12/2 Wolves, 12/13 @Spurs) https://x.com/TomerAzarly/status/2138107717076345011 ; per Law Murray, LA has lost 10 games this season after leading by more than 10 https://x.com/LawMurrayTheNU/status/2138115036170289495 ; per Tomer Azarly, season point differential by quarter: Q1 -15, Q2 +20, Q3 -124 (worst in NBA), Q4 -118 (3rd worst) https://x.com/TomerAzarly/status/2138105695329518027 . Per Joey Linn, Brandon Ingram played a team-high 35 MIN (7/19 FG, 0/4 3PT, 0/5 in the 4th) and LA has lost his 450 minutes by 102 points this season https://x.com/joeylinn_/status/2138103318392266856
 - **Prior Recent Results (Fixed-Date):**
   - Sun, Dec 27 vs. Philadelphia — **L 119–117** (Intuit Dome)
   - Sat, Dec 26 vs. Memphis — **L 122–100** (Intuit Dome)
   - Wed, Dec 23 vs. Golden State Warriors — **W 114–109** (Intuit Dome; snapped 8-game losing streak)
 
 ### Next Game & Upcoming Schedule (All Times PT — verified vs. ESPN Clippers schedule https://www.espn.com/nba/team/schedule/_/name/lac/la-clippers, checked Dec 29, 2026 at 6:45 PM PT; ESPN lists times in ET, converted to PT)
-- **Next Game:** **Thu, Dec 31, 2026 — 12:00 PM PT** @ Cleveland Cavaliers (Away) — game 2 of six-game road trip
+- **Next Game:** **Thu, Dec 31, 2026 — 12:00 PM PT** @ Cleveland Cavaliers (Away, Rocket Arena) — game 2 of six-game road trip. Cleveland is 15–18 (ESPN, checked Dec 30, 2026 at 6:38 AM PT)
 - **Fri, Jan 1 — 4:30 PM PT:** @ Toronto Raptors (Away)
 - **Sun, Jan 3 — 4:00 PM PT:** @ Washington Wizards (Away; MNMT)
 - **Tue, Jan 5 — 4:00 PM PT:** @ Orlando Magic (Away)
@@ -34,6 +36,8 @@
 ---
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
+
+- **Status check (Dec 30, 6:38 AM PT):** No official Clippers injury report for Dec 31 @ CLE found yet. ESPN Clippers injuries page lists Darius Garland (ankle) GTD (last note Dec 29: ruled out at Indiana), Bradley Beal (knee) GTD, Jordan Miller OUT (rotator cuff surgery Aug 26, re-eval in six months). No new Clippers roster moves found in beat-writer X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation) as of 6:35 AM PT Dec 30. — *Sources: ESPN https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers, checked Dec 30, 2026 at 6:38 AM PT*
 
 - **Status check (Dec 29, 6:45 PM PT):** Darius Garland (left ankle sprain, listed **DOUBTFUL**) did not play Dec 29 @ IND (absent from ESPN box score, checked 6:45 PM PT). Isaiah Jackson and Baba Miller were **AVAILABLE** off the bench (Tomer Azarly https://x.com/TomerAzarly/status/2138056894111789095, posted 3:37 PM PT); Miller played 19 MIN, Jackson DNP-Coach's Decision. Bradley Beal (knee) and Jordan Miller (left rotator cuff surgery) remain **OUT**. Nick Martinelli is **OUT** (Tomer Azarly, Dec 28, 2:03 PM PT). No new Clippers roster moves found in beat-writer X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation) as of 6:42 PM PT Dec 29. — *Sources: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213, checked Dec 29, 2026 at 6:45 PM PT; Tomer Azarly https://x.com/TomerAzarly/status/2138056894111789095 (posted 3:37 PM PT); Tomer Azarly https://x.com/TomerAzarly/status/2137670704531394890*
 
@@ -49,7 +53,8 @@
 - **Zeke Nnaji (F/C):** **DNP-Coach's Decision** Dec 27 vs. Philadelphia. — *Source: NBA.com box score, checked Dec 27, 2026 at 10:45 PM PT*
 - **Max Strus (G/F):** Postgame said "Yeah, I felt like myself all year" when asked about his preseason foot injury. — *Source: @nbapresserwire https://x.com/nbapresserwire/status/2137425788299563041, checked Dec 27, 2026 at 10:45 PM PT*
 - **Opponent note (PHI):** LeBron James, Ariel Hukporti, Caleb Love, and Rayan Rupert inactive for PHI. — *Source: NBA.com box score, checked Dec 27, 2026 at 10:45 PM PT*
-- **Opponent note (IND, for tonight):** Pascal Siakam (personal) upgraded to **questionable**; Jarace Walker (illness) **questionable**; Tyrese Haliburton (left hamstring strain), Quenton Jackson (left foot Jones fracture), and Ben Sheppard (left meniscus tear) **OUT**; Aaron Nesmith, Johnny Furphy, and T.J. McConnell are off the report. Indiana lost 125–102 at Denver on Sunday. — *Source: IndyStar (Dustin Dopirak, Dec 28, 3:05 PM PT) https://www.indystar.com/story/sports/nba/pacers/2026/12/28/pacers-injury-report-improves-but-pascal-siakam-jarace-walker-questionable/93402566007/, checked Dec 29, 2026 at 6:38 AM PT*
+- **Opponent note (IND, past — Dec 29 game over):** Pascal Siakam (personal) upgraded to **questionable**; Jarace Walker (illness) **questionable**; Tyrese Haliburton (left hamstring strain), Quenton Jackson (left foot Jones fracture), and Ben Sheppard (left meniscus tear) **OUT**; Aaron Nesmith, Johnny Furphy, and T.J. McConnell are off the report. Indiana lost 125–102 at Denver on Sunday. — *Source: IndyStar (Dustin Dopirak, Dec 28, 3:05 PM PT) https://www.indystar.com/story/sports/nba/pacers/2026/12/28/pacers-injury-report-improves-but-pascal-siakam-jarace-walker-questionable/93402566007/, checked Dec 29, 2026 at 6:38 AM PT*
+- **Opponent note (CLE):** Jaylon Tyson (right ankle) OUT, expected to miss at least 7-10 days (note dated Dec 23); Nae'Qwan Tomlin (back) OUT. — *Source: ESPN Cavaliers injuries https://www.espn.com/nba/team/injuries/_/name/cle/cleveland-cavaliers, checked Dec 30, 2026 at 6:38 AM PT*
 - **Opponent note (TOR):** Scottie Barnes (right knee strain) won't play this week, so he will miss the Clippers game in Toronto (Fri, Jan 1). — *Source: Law Murray https://x.com/LawMurrayTheNU/status/2137631550959481185 (posted 11:27 AM PT), checked Dec 28, 2026 at 2:40 PM PT*
 - **Active Roster Trade Status (Dec 16/17 Trade):** **Aaron Gordon** and **Zeke Nnaji** are active Clippers; **Rui Hachimura**, **Derrick Jones Jr.**, and **Kris Dunn** are with Denver. — *Source: ESPN box score, checked Dec 26, 2026 at 10:38 PM PT*
 - **Key Contract / Trade Deadline Note:** Brook Lopez ($9,187,500 expiring — *Source: Basketball Reference*); Aaron Gordon ($103.6M across 2026–27 through 2028–29 — *Source: HoopsHype*). NBA Trade Deadline: Thursday, Feb 11, 2027.
@@ -58,6 +63,7 @@
 
 ## 3. Confirmed News (With Source)
 
+- **Dec 29 postgame, Keaton Wagler on the 4th-quarter collapse:** "We got stagnant super early in the fourth quarter. Probably when there was like eight or nine minutes left. Just kinda went into ISO ball." — Joey Linn https://x.com/joeylinn_/status/2138126679897997657 (posted Dec 29, 8:14 PM PT)
 - **Dec 29: Clippers blew a 23-point lead in a 120-118 loss at Indiana; LA is 6-26** (Joey Linn https://x.com/joeylinn_/status/2138101775899205645; ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213, checked Dec 29, 2026 at 6:45 PM PT).
 - **Dec 29, 2026 — Darius Garland (left ankle sprain) downgraded to DOUBTFUL for tonight @ Indiana (4:00 PM PT); Isaiah Jackson and Baba Miller upgraded to PROBABLE (Clippers official injury report via Law Murray, 9:39 AM PT, and Tomer Azarly, 9:57 AM PT).** Law Murray https://x.com/LawMurrayTheNU/status/2137966666269266180; Tomer Azarly https://x.com/TomerAzarly/status/2137971378024571150.
 - **League news: Nuggets release DeMar DeRozan (Dec 28):** Denver confirmed in a press release that it released DeMar DeRozan after 26 games (Hoops Rumors, 3:59 PM ET update; ESPN https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release; Reuters). No team, including the Clippers, has been reported as signing him. — *Checked Dec 29, 2026 at 6:38 AM PT*
@@ -77,6 +83,8 @@
 
 ## 4. Rumors (Do Not Treat as Confirmed)
 
+- **Overnight check (Dec 30, 6:45 AM PT):** No new credible rumors overnight. Existing rumor items below remain unconfirmed.
+
 - **Lakers–Clippers "exploratory" Lopez talks (REPORTED BY UNVERIFIED ACCOUNTS):** @esidery posted Dec 28 that the Lakers and Clippers engaged in exploratory trade talks involving Brook Lopez (https://x.com/esidery/status/2137677239982469436), and @prescottnba claimed mutual interest with the Clippers eyeing Cameron Carr (https://x.com/prescottnba/status/2137601203844309423). Neither claim was confirmed by Shams, Stein, Law Murray, Tomer Azarly, or Joey Linn as of Dec 29, 6:34 AM PT. No deal exists.
 - **Lakers interest in Brook Lopez (REPORTED, NOT CONFIRMED):** Lakers fan account @CourtsideLaker posted Dec 27, citing Bleacher Report, that the Lakers are prioritizing a Lopez trade and the Clippers want a first-round pick (https://x.com/CourtsideLaker/status/2137262930714321180). @capcourtapp says SI's Chris Mannix floated Lopez to the Lakers (https://x.com/capcourtapp/status/2137399388473307261). We did not verify the primary B/R or SI reports. No deal exists.
 
@@ -89,8 +97,11 @@
 
 ## 5. Do Not Use (Banned / Failed-Verification Items)
 
+- **Never report Garland as in or out for Dec 31 @ CLE until the official injury report is posted.**
+- **Never treat fan mock trades as reports (e.g., @SleeperClippers' Sabonis + two 2nds for Ingram + Gradey Dick, Dec 29).**
+- **Never say the Clippers own a Toronto Raptors pick — unverified fan claim.**
+- **Never cite 6–25 as the current record (record is 6–26 after the Dec 29 loss at Indiana).**
 - **Do not name the Pacers' game-winning shooter until confirmed from the official play-by-play.**
-- **Do not use the 6-25 record — current record is 6-26 as of Dec 29.**
 - **Never call Garland, Baba Miller, or Isaiah Jackson "OUT" for Dec 29 @ Indiana** — all three are questionable/GTD (ESPN, checked Dec 29, 6:27 AM PT). Don't report any of them as playing until confirmed.
 - **Never say the Clippers signed, claimed, or are "in talks" with DeMar DeRozan** — only Denver's release is confirmed; Clippers links are fan speculation.
 - **Never report Cameron Carr as a Clippers target or a Lakers–Clippers Lopez deal as reported fact** — sourced only to unverified accounts (@esidery, @prescottnba).
@@ -100,7 +111,7 @@
 - **Never call Intuit Dome "Crypto.com Arena"** (home arena is Intuit Dome, Inglewood, CA).
 - **Never repeat or treat as real the @NbaTradeWire Mikal Bridges trade post**, the secondhand Aaron Gordon flip rumor (@TheBigLead citing Scotto), or the Chris Mannix "everyone except Wagler available / Garland to Memphis" rumor.
 - **Never speculate on a concussion diagnosis or long-term timeline for Yanic Konan Niederhäuser or Darius Garland** beyond the officially confirmed descriptions (Garland is officially OUT Dec 26 with a left ankle sprain; Niederhäuser is off the Dec 26 injury report after Wednesday's head injury).
-- **Never cite the Dec 26 Memphis loss as the last game or 6–24 as the current record** (last game is the Dec 27 119–117 loss to Philadelphia; record is 6–25).
+- **Never cite the Dec 26 Memphis loss as the last game or 6–24 as the current record** (last game is the Dec 29 120–118 loss at Indiana; record is 6–26).
 - **Never say the Clippers delayed opening their locker room on Dec 27.** Tomer Azarly's 40–50 minute locker-room delay posts were about the **76ers** locker room (https://x.com/TomerAzarly/status/2137414586995548269), and no reason was given.
 - **Never post fan-made or Grok-made trade ideas as reports**, such as Lopez for Jaden Hardy and seconds or Lopez for Collin Sexton.
 - **Never report a Lopez or Strus trade as done** — only Stein's reported pick-accumulation effort and unverified Lakers-interest chatter exist as of Dec 29, 6:40 AM PT.
@@ -110,29 +121,28 @@
 
 ## 6. Trending X Fan Debates & Saturday Mailbag Questions
 
-### Trending X Fan Debates (Dec 29, 2026 — evening)
-1. **Another blown 20+ point lead (3rd this season per Law Murray) — is this a coaching/closing problem or a talent problem?**
-   - *Context:* LA led by 23 and lost 120-118 at Indiana (ESPN). Pacers outscored LA 40-21 in the 4th. Quarters LAC 30-37-30-21, IND 30-18-32-40. Per Law Murray, this is the 3rd time this season the Clippers lost a game they led by more than 20 (https://x.com/LawMurrayTheNU/status/2138101888545698234). LA is 6-26 (1-15 Away), L3. Gordon 21 PTS, 10 REB; Wagler 21 PTS (4-6 3PT); Baba Miller 19 PTS off the bench; Ingram 18 PTS (7-19 FG, 0-4 3PT); Garland did not play.
-   - *Suggested angle:* A "fun GM" take on crunch-time creation and who should close, using only the verified box-score numbers above.
-2. **Lopez to the Lakers: hallway trade or no?**
-   - *Context:* Lakers-side accounts are pushing "exploratory talks" (@esidery https://x.com/esidery/status/2137677239982469436, ~460 likes; @prescottnba https://x.com/prescottnba/status/2137601203844309423, ~1.8K likes, 270 replies). Lakers fans are pushing back on the Clippers' asking price (@JSMonYT https://x.com/JSMonYT/status/2137664564116496690). Only Stein's pick-accumulation report is credible (see Rumors).
-   - *Suggested angle:* Lopez is a 38-year-old on a $9.19M expiring deal who went 6-10 from three Sunday. Contenders pay for spacing at center. Label it rumor-only.
-3. **DeRozan is a free agent. Should the Clippers care?**
-   - *Context:* Denver released DeRozan Dec 28 (ESPN). Clippers fans are joking (@RikDaddy https://x.com/RikDaddy/status/2137629421003833826, ~60 likes) and asking (@Kapachzilla https://x.com/Kapachzilla/status/2137708531503829374).
-   - *Suggested angle:* At 6–26, minutes go to Wagler, Kobe Sanders, and Baba Miller, not a 37-year-old rental. Pass, unless he takes a minimum and mentors (don't present this as reported).
-4. **Wagler minutes debate as Garland and Ingram return**
-   - *Context:* Lue called the Philly game a "blueprint" and Joey Linn flagged the challenge of running it "with Darius Garland and Brandon Ingram playing" (https://x.com/joeylinn_/status/2137707478657986672). Fans are split on Wagler's role (e.g., https://x.com/YourWorldChamp/status/2137798140858401276; critics in replies too).
-   - *Suggested angle:* +16 in 24 minutes Sunday (NBA.com). Keep the ball moving and don't bury the 19-year-old when the vets return.
-5. **Road trip opener: Pacers vs. a shorthanded Clippers team, again**
-   - *Context:* LA lost 132–124 to Indiana at home on Dec 20 (ESPN). Indiana (14–18) is without Haliburton, with Siakam questionable (IndyStar). LA is 1–14 on the road (ESPN).
-   - *Suggested angle:* Revenge for the Dec 20 loss. Haliburton is out, Nesmith is hot, and the Clippers have to win the 3rd quarter for once.
+### Trending X Fan Debates (Dec 30, 2026 — morning)
+1. **Blown leads / 4th-quarter ISO ball**
+   - *Context:* Per Tomer Azarly, 4th time this season LA led by 15+ and lost (12/29 @IND +19 listed by him, 11/4 Heat, 12/2 Wolves, 12/13 @Spurs) https://x.com/TomerAzarly/status/2138107717076345011 ; per Law Murray, LA has lost 10 games this season after leading by more than 10 https://x.com/LawMurrayTheNU/status/2138115036170289495 ; per Tomer Azarly, season point differential by quarter: Q1 -15, Q2 +20, Q3 -124 (worst in NBA), Q4 -118 (3rd worst) https://x.com/TomerAzarly/status/2138105695329518027 . Keaton Wagler postgame: "We got stagnant super early in the fourth quarter. Probably when there was like eight or nine minutes left. Just kinda went into ISO ball." — Joey Linn https://x.com/joeylinn_/status/2138126679897997657
+   - *Suggested angle:* It's not talent, it's late-game shot creation going stagnant; run the "blueprint" Ty Lue described after the Philly game — ball movement, let Wagler and Baba touch it in the 4th.
+2. **Brandon Ingram as closer**
+   - *Context:* Per Joey Linn, Brandon Ingram played a team-high 35 MIN (7/19 FG, 0/4 3PT, 0/5 in the 4th) and LA has lost his 450 minutes by 102 points this season https://x.com/joeylinn_/status/2138103318392266856
+   - *Suggested angle:* Real basketball case to stagger him and close with movement; deadline value question.
+3. **The rookie duo, Wagler + Baba Miller**
+   - *Context:* Wagler 21 PTS, 4-6 3PT at IND; Baba Miller 19 PTS on 7-9 off the bench at IND (ESPN). Joey Linn: "truly promising rookie duo" https://x.com/joeylinn_/status/2138110970149114000
+   - *Suggested angle:* Give the kids crunch-time reps in a lost season.
+4. **"Fire Ty Lue" fan chatter after 6–26**
+   - *Context:* LA is 6–26 (.188), 14th in the West, L3, 1–9 in last 10 (ESPN standings, checked Dec 30, 2026 at 6:38 AM PT).
+   - *Suggested angle:* Critique schemes and rotations, no personal jabs.
+5. **Deadline sell-off (trade Gordon/Ingram talk from fans)**
+   - *Context:* Fan deadline talk around Gordon and Ingram; NBA Trade Deadline is Thursday, Feb 11, 2027. Stein has reported a Lopez/Strus pick-accumulation effort (see Rumors); no deal exists.
+   - *Suggested angle:* What's a fair return; follows THE SELL-OFF Ep. 2 (Lopez).
 
-### Saturday Mailbag Questions & Callout Angles (Dec 29)
+### Saturday Mailbag Questions & Callout Angles (Dec 30)
 - **Top Mailbag Questions to Pull:**
-  1. Would you sign DeMar DeRozan at the minimum, or keep every minute for the kids?
-  2. Lopez to the Lakers: is a first-round pick the floor, or would you take seconds to free minutes for Niederhäuser?
-  3. When Garland and Ingram are both back, who loses minutes: Wagler, Kobe Sanders, or Strus?
-  4. Grade the road trip so far (send in after tonight's game at Indiana).
+  1. Should Wagler run the offense in the 4th even when Garland's back? (from @ClipNationIns mention)
+  2. Trade Gordon and Ingram before the deadline? (@chdatguy)
+  3. Young sets vs. Ingram/Gordon ISO late? (@alhenton)
 - **Callout angle (save for Fri/Sat):** "Road-trip report card." Fans grade the six-game trip (Dec 29–Jan 7) and send their deadline wish lists.
 
 ---
