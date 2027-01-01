@@ -1,6 +1,6 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Friday, January 1, 2027 — 10:30 AM PT  
+**Last verified:** Friday, January 1, 2027 — 10:50 AM PT  
 **Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, NBA.com, X beat writers, Tokchart)  
 **ElevenLabs status:** status.elevenlabs.io loaded with no outage banner visible; per-component status did not render (checked Jan 1, 2027 — 6:38 AM PT)  
 
@@ -39,8 +39,9 @@
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
 
-- **ESPN status labels (Clippers injuries page, checked Jan 1, 2027 at 6:38 AM PT):** Baba Miller **GTD** (ESPN's note is still dated Dec 31 and refers to the PAST game Thursday vs. CLE — right foot injury management, per Danny Cunningham of 92.3 The Fan); Bradley Beal **OUT** (note dated Oct 14, knee); Jordan Miller **OUT** (note dated Aug 26: torn left rotator cuff surgery, re-evaluated in six months, per Law Murray). Garland and Wagler are not listed. The official NBA injury report for TODAY, Fri, Jan 1 @ TOR could not be retrieved (NBA report host timed out at 6:40 AM PT). — *Source: https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers*
-- **Roster moves:** No new Clippers roster moves found in beat-writer/insider X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation, Clippers PR) as of 6:40 AM PT Jan 1. — *Checked Jan 1, 2027 at 6:40 AM PT*
+- **Official Clippers injury report for TODAY, Fri, Jan 1 @ Toronto (4:30 PM PT) — posted by Clippers PR 9:53 AM PT, checked Jan 1, 2027 at 10:45 AM PT:** OUT — Darius Garland (left ankle injury management), Baba Miller (illness), Bradley Beal (right knee injury management), Jordan Miller (left rotator cuff surgery), Nick Martinelli (two-way). Confirmed by Tomer Azarly (10:17 AM PT). — *Sources: Clippers PR https://x.com/ClippersPR/status/2139057343241257410; Tomer Azarly https://x.com/TomerAzarly/status/2139063488119275717*
+- **ESPN status labels (Clippers injuries page, checked Jan 1, 2027 at 6:38 AM PT):** Baba Miller **GTD** (ESPN's note is still dated Dec 31 and refers to the PAST game Thursday vs. CLE — right foot injury management, per Danny Cunningham of 92.3 The Fan); Bradley Beal **OUT** (note dated Oct 14, knee); Jordan Miller **OUT** (note dated Aug 26: torn left rotator cuff surgery, re-evaluated in six months, per Law Murray). Garland and Wagler are not listed. The official NBA injury report for TODAY, Fri, Jan 1 @ TOR could not be retrieved (NBA report host timed out at 6:40 AM PT). — *Source: https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers* ESPN's Clippers injuries page had not yet been updated for the Jan 1 game as of 10:45 AM PT (still shows Baba Miller GTD with the Dec 31 note; Garland not listed).
+- **Roster moves:** No new Clippers roster moves found in beat-writer/insider X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation, Clippers PR) as of 10:45 AM PT Jan 1. — *Checked Jan 1, 2027 at 6:40 AM PT*
 - **Dec 31 @ CLE outcome (ESPN box score, checked Dec 31, 2026 at 2:42 PM PT):** Darius Garland (left ankle sprain, was Questionable) returned and started, 28 MIN; Keaton Wagler (left shoulder, was Questionable) played 21 MIN off the bench; Isaiah Jackson played 10 MIN; Baba Miller did not play.
 - **Official NBA injury report for TODAY, Thu, Dec 31 @ CLE (12:00 PM PT / 3:00 PM ET) — report time 12/31/26 09:30 AM ET (6:30 AM PT), checked Dec 31, 2026 at 6:38 AM PT (pre-game — SUPERSEDED by the outcome above):** Darius Garland — **Questionable** (left ankle sprain); Baba Miller — **Questionable** (right foot injury management); Keaton Wagler — **Questionable** (left shoulder soreness, per Clippers PR's Dec 30 report); Bradley Beal — **Out** (right knee injury management); Jordan Miller — **Out** (left rotator cuff surgery); Nick Martinelli — **Out** (G League – Two-Way). Unchanged from the Dec 30 report. — *Sources: NBA official injury report https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_09_30AM.pdf, checked Dec 31, 2026 at 6:38 AM PT; Clippers PR https://x.com/ClippersPR/status/2138393717715210419 (posted Dec 30, 1:56 PM PT)*
 - **Status check (Dec 30, 2:36 PM PT) — SUPERSEDED by the Dec 31 report above:** Garland upgraded Out → Questionable; Wagler added Questionable; Baba Miller Questionable; Isaiah Jackson removed from the report. — *Source: NBA official injury report https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_30PM.pdf, checked Dec 30, 2026 at 2:36 PM PT*
@@ -67,6 +68,7 @@
 
 ## 3. Confirmed News (With Source)
 
+- **Jan 1 — Darius Garland (left ankle injury management) and Baba Miller (illness) are OUT tonight @ Toronto (4:30 PM PT), the second night of a back-to-back. Garland scored 23 in his return Dec 31 at Cleveland after missing time with a left ankle sprain. Beal, Jordan Miller and Nick Martinelli are also out.** — Clippers PR https://x.com/ClippersPR/status/2139057343241257410 (posted 9:53 AM PT); Tomer Azarly https://x.com/TomerAzarly/status/2139063488119275717 (posted 10:17 AM PT)
 - **Jan 1 — No new confirmed Clippers news overnight.** Beat-writer/insider X check as of 6:40 AM PT found no Clippers roster moves or official announcements.
 - **Dec 31 — Cavaliers 135, Clippers 123 at Rocket Arena; LA falls to 6-27 (L4). Darius Garland returned from his left ankle sprain with 23 PTS in his first game against Cleveland since the Cavaliers traded him to LA; Yanic Konan Niederhäuser had a career-high 21 PTS (per Joey Linn); Donovan Mitchell scored 42. — ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910228 (checked 2:42 PM PT); Joey Linn https://x.com/joeylinn_/status/2138763029307346962 (posted 2:23 PM PT)**
 - **(Pre-game) Dec 31 — Game day: Clippers @ Cavaliers, 12:00 PM PT, ClipperVision.** — Clippers official https://x.com/LAClippers/status/2138641467971366926 (posted 6:20 AM PT). Garland (questionable) could face Cleveland for the first time since the Cavaliers traded him to LA; Max Strus also returns to Cleveland (cleveland.com preview, Dec 31, 5:00 a.m. ET https://www.cleveland.com/cavs/2026/12/cavs-vs-clippers-preview-odds-injury-report-tv.html).
@@ -113,6 +115,7 @@
 
 ## 5. Do Not Use (Banned / Failed-Verification Items)
 
+- Any claim that Garland or Baba Miller will play tonight (Jan 1) @ Toronto — both officially OUT per Clippers PR (9:53 AM PT).
 - "Wagler started the second half ahead of Garland" on Dec 31 — fan-account claim (x.com/0xkyliekim), not verified in ESPN box/play-by-play; do not use.
 - "Wagler's 6 assists were a career high" — fan-account claim; wrong, ESPN and NBA.com show 5 AST on Dec 31. Do not use.
 - Any claim of Clippers–Raptors Barrett trade talks as fact (see Rumors) and any specific Barrett salary figure (not verified today).
@@ -121,7 +124,6 @@
 - **Garland 'questionable/doubtful/out' for Cleveland — outdated; he played Dec 31**
 - **Dec 29 @ IND box score as 'last game' — superseded by Dec 31 @ CLE**
 - **Do not call Aaron Gordon's situation a trade request or a done deal; as of Dec 30, 2:40 PM PT it is Sam Amick's report that he is open to a trade.**
-- **Garland, Wagler, and Baba Miller are all officially Questionable for today @ CLE (NBA injury report 09:30 AM ET, checked Dec 31, 6:38 AM PT); do not report any of them as in or out until the team rules them in/out.**
 - **Do not name or describe the "franchise record" Keaton Wagler set** from the Clippers' Dec 30 post — the post does not specify it and it was not verified.
 - **Do not use @WireReportOrg's Brook Lopez on/off split ("outscored by 82 points in the 117 minutes Lopez sat")** — not verified against NBA.com lineup data.
 - **Do not call the Anthony Davis trade "official"** — it is Shams' Dec 29 report ("sources tell ESPN").
@@ -148,7 +150,7 @@
 
 ### Trending X Fan Debates (Jan 1, 2027 — morning, checked 6:40 AM PT)
 1. **Garland after the Cleveland return: sell high or build around him?**
-   Context: Darius Garland scored 23 (8-15 FG, 3-6 3PT) in 28 min in his first game back from a left ankle sprain and his first game vs. Cleveland since the trade (ESPN box https://www.espn.com/nba/boxscore/_/gameId/401910228). Evan Sidery's report that rival execs expect LA to take calls on Garland is UNCONFIRMED (see Rumors). Fans are split: @SleeperClippers' New Year's list includes "Explore Garland and Ingram trades" https://x.com/SleeperClippers/status/2138860266255237471.
+   Context: Darius Garland scored 23 (8-15 FG, 3-6 3PT) in 28 min in his first game back from a left ankle sprain and his first game vs. Cleveland since the trade (ESPN box https://www.espn.com/nba/boxscore/_/gameId/401910228). Evan Sidery's report that rival execs expect LA to take calls on Garland is UNCONFIRMED (see Rumors). Fans are split: @SleeperClippers' New Year's list includes "Explore Garland and Ingram trades" https://x.com/SleeperClippers/status/2138860266255237471. Garland is OUT tonight @ Toronto (left ankle injury management, per Clippers PR 9:53 AM PT).
    *Suggested angle:* A 23-point return is exactly when a front office listens; the fun-GM move is to take calls but only move him for a young ball handler or picks that fit Wagler's timeline.
    *Suggested hook:* "Darius Garland drops 23 in his Cleveland return. Sell high, or is he the guy next to Wagler?"
    *Pillar:* Rebuild
