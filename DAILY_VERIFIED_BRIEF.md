@@ -1,6 +1,6 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Friday, January 1, 2027 — 6:45 AM PT  
+**Last verified:** Friday, January 1, 2027 — 10:30 AM PT  
 **Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, NBA.com, X beat writers, Tokchart)  
 **ElevenLabs status:** status.elevenlabs.io loaded with no outage banner visible; per-component status did not render (checked Jan 1, 2027 — 6:38 AM PT)  
 
@@ -16,7 +16,7 @@
 - **Top 3 Clippers Lines (Dec 31 fixed-date box score — ESPN):**
   1. **Darius Garland:** 23 PTS, 1 REB, 4 AST (8-15 FG, 3-6 3PT, 4-4 FT, 28 MIN, -15) — started, first game back from left ankle sprain
   2. **Yanic Konan Niederhäuser:** 21 PTS, 9 REB, 1 AST, 1 BLK (8-11 FG, 1-1 3PT, 4-4 FT, 20 MIN off bench, +5) — career high per Joey Linn https://x.com/joeylinn_/status/2138763029307346962
-  3. **Keaton Wagler:** 15 PTS, 1 REB, 6 AST, 2 STL (5-11 FG, 1-4 3PT, 4-5 FT, 21 MIN off bench, -10)
+  3. **Keaton Wagler:** 15 PTS, 1 REB, 5 AST, 2 STL (5-11 FG, 1-4 3PT, 4-5 FT, 21 MIN off bench, -10)
 - **Other Notable Dec 31 Lines (ESPN):** Max Strus 12 PTS (3-7 3PT); Brandon Ingram 10 PTS, 5 REB, 2 AST (4-12 FG, 0-4 3PT, -22); Brook Lopez 9 PTS, 4 REB, 2 BLK; Jalen Pickett 8 PTS (2-2 3PT), 3 AST, +13; Gradey Dick 8 PTS; Aaron Gordon 7 PTS, 6 REB; Isaiah Jackson 4 PTS in 10 MIN; Kobe Sanders 3 PTS; Cam Christie 3 PTS. DNP-Coach's Decision: Zeke Nnaji. Baba Miller did not play (OUT). Clippers starters: Ingram, Gordon, Lopez, Sanders, Garland (Tomer Azarly https://x.com/TomerAzarly/status/2138726206388552159). CLE: Donovan Mitchell 42 PTS, 9 AST (16-26 FG); Evan Mobley 21 PTS, 10 REB; James Harden 19 PTS, 6 AST; Jarrett Allen 17 PTS. Cleveland is 16–18.
 - **Postgame note:** per Tomer Azarly (citing Stathead), the 6-27 start is the Clippers' worst through 33 games since 1999 and the 4th worst 33-game start in franchise history https://x.com/TomerAzarly/status/2138763224065687851
 - **Prior Recent Results (Fixed-Date):**
@@ -114,7 +114,7 @@
 ## 5. Do Not Use (Banned / Failed-Verification Items)
 
 - "Wagler started the second half ahead of Garland" on Dec 31 — fan-account claim (x.com/0xkyliekim), not verified in ESPN box/play-by-play; do not use.
-- "Wagler's 6 assists were a career high" — fan-account claim, not verified; do not use.
+- "Wagler's 6 assists were a career high" — fan-account claim; wrong, ESPN and NBA.com show 5 AST on Dec 31. Do not use.
 - Any claim of Clippers–Raptors Barrett trade talks as fact (see Rumors) and any specific Barrett salary figure (not verified today).
 - Fan "year in review" posts listing league punishments/fines/suspensions for the Clippers — unverified and legal/ownership-sensitive; do not use.
 - **6–26 record — outdated; current record is 6–27 (ESPN, checked Dec 31, 2026 2:44 PM PT)**
@@ -205,7 +205,7 @@
 ### TikTok Audio / Format Ideas (checked Jan 1, 2027 at 6:40 AM PT)
 - Tokchart's trending-sounds dashboard required sign-in this morning, so no specific trending audio was verified today. Do not name a "trending" sound without re-checking.
 - Format idea (no specific audio): "New Year's resolutions for the Clippers" list video — one resolution per beat cut (Lopez for a 1st, Garland decision, more Yanic minutes), tied to the Friday Mailbag callout.
-- Format idea: "Then vs. now" young-core split — "3 games ago: bust talk" → Wagler 15 PTS/6 AST and Yanic career-high 21 in Cleveland (ESPN box).
+- Format idea: "Then vs. now" young-core split — "3 games ago: bust talk" → Wagler 15 PTS/5 AST and Yanic career-high 21 in Cleveland (ESPN box).
 
 ---
 
