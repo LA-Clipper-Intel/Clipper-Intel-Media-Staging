@@ -1,8 +1,8 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Thursday, December 31, 2026 — 6:45 PM PT  
+**Last verified:** Friday, January 1, 2027 — 6:45 AM PT  
 **Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, NBA.com, X beat writers, Tokchart)  
-**ElevenLabs status:** All Systems Operational, no outage spotted (checked Dec 31, 2026 — 6:41 PM PT via status.elevenlabs.io)  
+**ElevenLabs status:** status.elevenlabs.io loaded with no outage banner visible; per-component status did not render (checked Jan 1, 2027 — 6:38 AM PT)  
 
 ---
 
@@ -11,8 +11,8 @@
 ### Last Game
 - **Date / Matchup:** Thu, Dec 31, 2026 — LA Clippers at Cleveland Cavaliers (Rocket Arena, Cleveland, OH)
 - **Final Score:** Cavaliers 135, Clippers 123 (**L**). Quarters LAC 24-39-22-38, CLE 35-30-36-34. FG: LAC 43-87 (49%), 14-36 3PT, 23-27 FT, 13 TO; CLE 51-89 (57%), 13-33 3PT, 20-24 FT, 10 TO. Cleveland leads the season series 1-0. Officials: Ray Acosta, Eric Dalen, Brent Haskill. — *Source: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910228, checked Dec 31, 2026 at 2:42 PM PT*
-- **Current Record:** **6–27** (1–16 Away), **L4** — *Source: ESPN box score + ESPN standings, checked Dec 31, 2026 at 2:44 PM PT*
-- **Standings:** 14th in the West, 6–27, 22.5 GB of 1st-place San Antonio (30–6); 1–9 in last 10; New Orleans (8–27) is 13th, Sacramento (4–27) is 15th. — *Source: ESPN standings, checked Dec 31, 2026 at 2:44 PM PT*
+- **Current Record:** **6–27** (5–11 Home, 1–16 Away), **L4**, 1–9 in last 10 — *Source: ESPN standings https://www.espn.com/nba/standings, checked Jan 1, 2027 at 6:38 AM PT*
+- **Standings:** 14th in the West, 22.5 GB of 1st-place San Antonio (30–6). New Orleans (8–28, L10) is 13th after losing 116–111 to the Lakers on Dec 31; Sacramento (4–28, L6) is 15th after losing 123–105 to Denver on Dec 31. — *Source: ESPN standings, checked Jan 1, 2027 at 6:38 AM PT*
 - **Top 3 Clippers Lines (Dec 31 fixed-date box score — ESPN):**
   1. **Darius Garland:** 23 PTS, 1 REB, 4 AST (8-15 FG, 3-6 3PT, 4-4 FT, 28 MIN, -15) — started, first game back from left ankle sprain
   2. **Yanic Konan Niederhäuser:** 21 PTS, 9 REB, 1 AST, 1 BLK (8-11 FG, 1-1 3PT, 4-4 FT, 20 MIN off bench, +5) — career high per Joey Linn https://x.com/joeylinn_/status/2138763029307346962
@@ -25,7 +25,7 @@
   - Sat, Dec 26 vs. Memphis — **L 122–100** (Intuit Dome)
   - Wed, Dec 23 vs. Golden State Warriors — **W 114–109** (Intuit Dome; snapped 8-game losing streak)
 
-### Next Game & Upcoming Schedule (All Times PT — verified vs. ESPN Clippers schedule https://www.espn.com/nba/team/schedule/_/name/lac/la-clippers, checked Dec 31, 2026 at 2:40 PM PT; ESPN lists times in ET, converted to PT)
+### Next Game & Upcoming Schedule (All Times PT — verified vs. ESPN Clippers schedule https://www.espn.com/nba/team/schedule/_/name/lac/la-clippers, rechecked Jan 1, 2027 at 6:38 AM PT; ESPN lists times in ET, converted to PT)
 - **Next Game:** Fri, Jan 1, 2027 — 4:30 PM PT @ Toronto Raptors (Away) — second night of a back-to-back, game 3 of the six-game road trip.
 - **Sun, Jan 3 — 4:00 PM PT:** @ Washington Wizards (Away; MNMT)
 - **Tue, Jan 5 — 4:00 PM PT:** @ Orlando Magic (Away)
@@ -39,10 +39,10 @@
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
 
+- **ESPN status labels (Clippers injuries page, checked Jan 1, 2027 at 6:38 AM PT):** Baba Miller **GTD** (ESPN's note is still dated Dec 31 and refers to the PAST game Thursday vs. CLE — right foot injury management, per Danny Cunningham of 92.3 The Fan); Bradley Beal **OUT** (note dated Oct 14, knee); Jordan Miller **OUT** (note dated Aug 26: torn left rotator cuff surgery, re-evaluated in six months, per Law Murray). Garland and Wagler are not listed. The official NBA injury report for TODAY, Fri, Jan 1 @ TOR could not be retrieved (NBA report host timed out at 6:40 AM PT). — *Source: https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers*
+- **Roster moves:** No new Clippers roster moves found in beat-writer/insider X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation, Clippers PR) as of 6:40 AM PT Jan 1. — *Checked Jan 1, 2027 at 6:40 AM PT*
 - **Dec 31 @ CLE outcome (ESPN box score, checked Dec 31, 2026 at 2:42 PM PT):** Darius Garland (left ankle sprain, was Questionable) returned and started, 28 MIN; Keaton Wagler (left shoulder, was Questionable) played 21 MIN off the bench; Isaiah Jackson played 10 MIN; Baba Miller did not play.
 - **Official NBA injury report for TODAY, Thu, Dec 31 @ CLE (12:00 PM PT / 3:00 PM ET) — report time 12/31/26 09:30 AM ET (6:30 AM PT), checked Dec 31, 2026 at 6:38 AM PT (pre-game — SUPERSEDED by the outcome above):** Darius Garland — **Questionable** (left ankle sprain); Baba Miller — **Questionable** (right foot injury management); Keaton Wagler — **Questionable** (left shoulder soreness, per Clippers PR's Dec 30 report); Bradley Beal — **Out** (right knee injury management); Jordan Miller — **Out** (left rotator cuff surgery); Nick Martinelli — **Out** (G League – Two-Way). Unchanged from the Dec 30 report. — *Sources: NBA official injury report https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_09_30AM.pdf, checked Dec 31, 2026 at 6:38 AM PT; Clippers PR https://x.com/ClippersPR/status/2138393717715210419 (posted Dec 30, 1:56 PM PT)*
-- **ESPN status labels (Clippers injuries page, checked Dec 31, 2026 at 6:40 PM PT):** Baba Miller **GTD** (ESPN label changed from OUT; its note is still dated Dec 31 and refers to Thursday vs. CLE, right foot injury management, per Danny Cunningham of 92.3 The Fan); Bradley Beal **OUT** (note dated Oct 14); Jordan Miller **OUT** (note dated Aug 26: rotator cuff surgery, re-evaluated in six months). Garland and Wagler are not listed. The official NBA injury report for Fri, Jan 1 @ TOR could not be retrieved at 6:40 PM PT (NBA report host timed out). — *Source: https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers*
-- **Roster moves:** No new Clippers roster moves found in beat-writer/insider X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation, Clippers PR) as of 6:40 PM PT Dec 31. — *Checked Dec 31, 2026 at 6:40 PM PT*
 - **Status check (Dec 30, 2:36 PM PT) — SUPERSEDED by the Dec 31 report above:** Garland upgraded Out → Questionable; Wagler added Questionable; Baba Miller Questionable; Isaiah Jackson removed from the report. — *Source: NBA official injury report https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_30PM.pdf, checked Dec 30, 2026 at 2:36 PM PT*
 
 - **Status check (Dec 29, 6:45 PM PT):** Darius Garland (left ankle sprain, listed **DOUBTFUL**) did not play Dec 29 @ IND (absent from ESPN box score, checked 6:45 PM PT). Isaiah Jackson and Baba Miller were **AVAILABLE** off the bench (Tomer Azarly https://x.com/TomerAzarly/status/2138056894111789095, posted 3:37 PM PT); Miller played 19 MIN, Jackson DNP-Coach's Decision. Bradley Beal (knee) and Jordan Miller (left rotator cuff surgery) remain **OUT**. Nick Martinelli is **OUT** (Tomer Azarly, Dec 28, 2:03 PM PT). No new Clippers roster moves found in beat-writer X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation) as of 6:42 PM PT Dec 29. — *Sources: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213, checked Dec 29, 2026 at 6:45 PM PT; Tomer Azarly https://x.com/TomerAzarly/status/2138056894111789095 (posted 3:37 PM PT); Tomer Azarly https://x.com/TomerAzarly/status/2137670704531394890*
@@ -67,6 +67,7 @@
 
 ## 3. Confirmed News (With Source)
 
+- **Jan 1 — No new confirmed Clippers news overnight.** Beat-writer/insider X check as of 6:40 AM PT found no Clippers roster moves or official announcements.
 - **Dec 31 — Cavaliers 135, Clippers 123 at Rocket Arena; LA falls to 6-27 (L4). Darius Garland returned from his left ankle sprain with 23 PTS in his first game against Cleveland since the Cavaliers traded him to LA; Yanic Konan Niederhäuser had a career-high 21 PTS (per Joey Linn); Donovan Mitchell scored 42. — ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910228 (checked 2:42 PM PT); Joey Linn https://x.com/joeylinn_/status/2138763029307346962 (posted 2:23 PM PT)**
 - **(Pre-game) Dec 31 — Game day: Clippers @ Cavaliers, 12:00 PM PT, ClipperVision.** — Clippers official https://x.com/LAClippers/status/2138641467971366926 (posted 6:20 AM PT). Garland (questionable) could face Cleveland for the first time since the Cavaliers traded him to LA; Max Strus also returns to Cleveland (cleveland.com preview, Dec 31, 5:00 a.m. ET https://www.cleveland.com/cavs/2026/12/cavs-vs-clippers-preview-odds-injury-report-tv.html).
 - **(Pre-game) Dec 31 — Official NBA injury report (09:30 AM ET) unchanged for LAC:** Garland, Baba Miller, Wagler Questionable; Beal, Jordan Miller, Martinelli Out. — https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_09_30AM.pdf (checked 6:38 AM PT)
@@ -95,6 +96,7 @@
 
 ## 4. Rumors (Do Not Treat as Confirmed)
 
+- **(Unverified, secondhand) RTNToronto (fan/aggregator account) posted Dec 31 that the Clippers and Raptors "recently engaged in exploratory trade talks involving RJ Barrett," with Brook Lopez and Max Strus going to Toronto. No primary source cited; not confirmed by ESPN/Stein/Law Murray/Tomer Azarly.** https://x.com/RTNToronto/status/2138788072930087408
 - **Aaron Gordon trade interest (Dec 30):** The Athletic's Sam Amick reported, citing league sources, that Aaron Gordon would be "very open" to a trade to a playoff team before the deadline; reporting also notes his contract could complicate a deal. This is reporting on a player's openness, not a trade or trade request. — Hoops Rumors https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html ; Sam Amico/Hoops Wire via https://x.com/AmicoHoops (posted Dec 30, 1:50 PM PT); RealGM https://basketball.realgm.com/wiretap/289140/Aaron-Gordon-Open-To-Being-Traded-To-Playoff-Team
 
 - **Overnight check (Dec 31, 6:40 AM PT):** No new credible Clippers rumors overnight from Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, or Clips Nation. Fan-made trade ideas circulating on X (e.g., Ingram or Gordon + Gradey Dick for Porzingis' contract and picks, @LALukesh https://x.com/LALukesh/status/2138376471739838769) are fan ideas, not reports. Existing rumor items below remain unconfirmed.
@@ -111,6 +113,10 @@
 
 ## 5. Do Not Use (Banned / Failed-Verification Items)
 
+- "Wagler started the second half ahead of Garland" on Dec 31 — fan-account claim (x.com/0xkyliekim), not verified in ESPN box/play-by-play; do not use.
+- "Wagler's 6 assists were a career high" — fan-account claim, not verified; do not use.
+- Any claim of Clippers–Raptors Barrett trade talks as fact (see Rumors) and any specific Barrett salary figure (not verified today).
+- Fan "year in review" posts listing league punishments/fines/suspensions for the Clippers — unverified and legal/ownership-sensitive; do not use.
 - **6–26 record — outdated; current record is 6–27 (ESPN, checked Dec 31, 2026 2:44 PM PT)**
 - **Garland 'questionable/doubtful/out' for Cleveland — outdated; he played Dec 31**
 - **Dec 29 @ IND box score as 'last game' — superseded by Dec 31 @ CLE**
@@ -140,57 +146,66 @@
 
 ## 6. Trending X Fan Debates & Saturday Mailbag Questions
 
-### Trending X Fan Debates (Dec 31, 2026 — morning, checked 6:40 AM PT)
-1. **Garland's return to Cleveland (questionable) on New Year's Eve**
-   - *Context:* Darius Garland (left ankle sprain) was Questionable for the Dec 31, 12:00 PM PT game at Cleveland (NBA injury report 09:30 AM ET https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_09_30AM.pdf). It was his first game in Cleveland since the Cavaliers traded him to LA; Max Strus also returns (cleveland.com https://www.cleveland.com/cavs/2026/12/cavs-vs-clippers-preview-odds-injury-report-tv.html). Cavaliers are 11.5-point favorites (Dan Cunningham https://x.com/RealDCunningham/status/2138633217859027423); Locked On Cavs revisited the Harden/Garland trade today (https://x.com/RealDCunningham/status/2138606345465036809). Cleveland is 15–18, LA 6–26 (ESPN standings, checked 6:33 AM PT).
-   - *Suggested angle:* Revenge-game storyline is fun, but the real Clippers question is whether Garland's return pushes the ball into fewer hands late — or helps the kids get cleaner looks.
-   - *Suggested hook:* "Darius Garland played his first game back in Cleveland as an 11.5-point underdog."
-   - *Pillar:* Game day/stats
-   - *Hook type:* Surprising number — source: Dan Cunningham https://x.com/RealDCunningham/status/2138633217859027423
-2. **"Fire Ty Lue" chatter and a fan petition**
-   - *Context:* A fan account is pushing a #FireTyLue petition (@thanos0832 https://x.com/thanos0832/status/2138440760391287138); @CJKap25's post questioning Lue's results drew the most engagement in this check (https://x.com/CJKap25/status/2138396132279816584). Per Tomer Azarly, LA's season point differential is -124 in 3rd quarters (worst in NBA) and -118 in 4th quarters (https://x.com/TomerAzarly/status/2138105695329518027). LA is 6–26, L3, 1–9 in last 10 (ESPN standings, checked Dec 31, 6:33 AM PT).
-   - *Suggested angle:* Stay on schemes, rotations, and closing lineups — no personal jabs. The second-half collapse is the data point fans should argue about.
-   - *Suggested hook:* "Before you sign the 'Fire Lue' petition, look at the real problem: -124 in 3rd quarters."
-   - *Pillar:* Game day/stats
-   - *Hook type:* Contrarian take — source: Tomer Azarly https://x.com/TomerAzarly/status/2138105695329518027
-3. **Should the kids close games? (Wagler / Baba Miller / Niederhäuser)**
-   - *Context:* Dec 29 at Indiana (ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213): Wagler 21 PTS (6-9 FG, 4-6 3PT), Baba Miller 19 PTS in 19 MIN off the bench. Fans argue the young players should be on the floor late (@baller_zuri https://x.com/baller_zuri/status/2138439499692621904; @lamy467 https://x.com/lamy467/status/2138431721507045582). Both Wagler and Baba Miller were Questionable for the Dec 31 game (NBA injury report, checked 6:38 AM PT).
-   - *Suggested angle:* A 6–26 team should be buying crunch-time reps for its future; the kids earned it in Indy.
-   - *Suggested hook:* "Two rookies dropped 40 combined in Indy. Both were questionable for Dec 31."
-   - *Pillar:* Rebuild
-   - *Hook type:* Twist — source: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213
-4. **Deadline sell-off: is Aaron Gordon already a flip candidate?**
-   - *Context:* Reuters: Gordon is expected to play his sixth game as a Clipper on Dec 31, and LA is 1–4 since his debut (https://www.reuters.com/sports/basketball/new-look-clippers-work-cohesion-against-cavaliers--flm-2026-12-30/). The Athletic's Sam Amick reported Gordon would be "very open" to a trade to a playoff team (see Rumors; Hoops Rumors https://www.hoopsrumors.com/2026/12/amicks-latest-gordon-jones-brooks-black-suggs.html). Fans are floating full sell-offs (fan idea, @Alex_PorterEnt https://x.com/Alex_PorterEnt/status/2138479339247464855). Trade deadline: Thursday, Feb 11, 2027.
-   - *Suggested angle:* What does a smart Clippers sell-off look like when the team doesn't control its own 2030–2033 firsts? Picks from Toronto plus young upside.
-   - *Suggested hook:* "Aaron Gordon has played five games as a Clipper. He's reportedly already open to a trade."
-   - *Pillar:* Rebuild
-   - *Hook type:* Surprising number — source: Reuters https://www.reuters.com/sports/basketball/new-look-clippers-work-cohesion-against-cavaliers--flm-2026-12-30/
+### Trending X Fan Debates (Jan 1, 2027 — morning, checked 6:40 AM PT)
+1. **Garland after the Cleveland return: sell high or build around him?**
+   Context: Darius Garland scored 23 (8-15 FG, 3-6 3PT) in 28 min in his first game back from a left ankle sprain and his first game vs. Cleveland since the trade (ESPN box https://www.espn.com/nba/boxscore/_/gameId/401910228). Evan Sidery's report that rival execs expect LA to take calls on Garland is UNCONFIRMED (see Rumors). Fans are split: @SleeperClippers' New Year's list includes "Explore Garland and Ingram trades" https://x.com/SleeperClippers/status/2138860266255237471.
+   *Suggested angle:* A 23-point return is exactly when a front office listens; the fun-GM move is to take calls but only move him for a young ball handler or picks that fit Wagler's timeline.
+   *Suggested hook:* "Darius Garland drops 23 in his Cleveland return. Sell high, or is he the guy next to Wagler?"
+   *Pillar:* Rebuild
+   *Hook type:* Question
+   Source: https://www.espn.com/nba/boxscore/_/gameId/401910228
+2. **Yanic Konan Niederhäuser's breakout night**
+   Context: Career-high 21 PTS, 9 REB on 8-11 FG in 20 min off the bench, +5 on a night LA lost by 12 (ESPN box; career high per Joey Linn https://x.com/joeylinn_/status/2138763029307346962). @followAdamA: "Just 2 games ago people were worried about Yanic." https://x.com/followAdamA/status/2138862842157908029
+   *Suggested angle:* Efficiency plus rim presence in 20 minutes says he has earned a bigger share of Lopez's minutes, especially with Lopez reportedly available for picks.
+   *Suggested hook:* "8-of-11. 21 points. 20 minutes. Yanic Konan Niederhäuser just had the night of his career."
+   *Pillar:* Game day/stats
+   *Hook type:* Surprising number
+   Source: https://x.com/joeylinn_/status/2138763029307346962
+3. **Lopez & Strus to Toronto mock trades before tonight's game**
+   Context: Marc Stein reported the Clippers are trying to turn Brook Lopez and Max Strus into draft picks (via Hoops Wire https://hoopswire.com/clippers-making-brook-lopez-max-strus-available-in-pursuit-of-draft-picks/). Fan-made Barrett mock trades are everywhere ahead of tonight's 4:30 PM PT game in Toronto (fan-made: @SleeperClippers https://x.com/SleeperClippers/status/2138819213687189511). Reports of actual Barrett talks are unverified (see Rumors).
+   *Suggested angle:* Per Stein, the reported goal is picks, so taking back a big salary for a win-now wing cuts against the rebuild.
+   *Suggested hook:* "Hot take: the best Brook Lopez trade brings back zero players."
+   *Pillar:* Rebuild
+   *Hook type:* Contrarian take
+   Source: https://hoopswire.com/clippers-making-brook-lopez-max-strus-available-in-pursuit-of-draft-picks/
+4. **Brandon Ingram's rough night in Cleveland**
+   Context: Ingram went 4-12 FG, 0-4 3PT, 10 PTS, -22 on Dec 31 (ESPN box; Joey Linn https://x.com/joeylinn_/status/2138763029307346962). @The_General5: "Clippers have to trade Brandon Ingram…" https://x.com/The_General5/status/2138751792364081217
+   *Suggested angle:* One bad night isn't the whole story, but a -22 while three young guys were lighting it up makes the minutes debate real.
+   *Suggested hook:* "4-of-12, 0-for-4 from three, -22. Is Brandon Ingram in a slump or a bad fit?"
+   *Pillar:* Game day/stats
+   *Hook type:* Question
+   Source: https://www.espn.com/nba/boxscore/_/gameId/401910228
+5. **Tonight in Toronto: the Kawhi trade picks**
+   Context: LA plays @ Toronto tonight, Fri Jan 1, 4:30 PM PT (ESPN schedule). From the Kawhi Leonard trade, the Clippers own Toronto's 2031 and 2033 first-round picks (see Do Not Use list for pick facts).
+   *Suggested angle:* Rebuild fans have a long-term rooting interest in Toronto's future; the Kawhi deal keeps paying back.
+   *Suggested hook:* "Twist: the Clippers play the Raptors tonight, and they own two future Raptors first-rounders."
+   *Pillar:* History
+   *Hook type:* Twist
+   Source: https://www.espn.com/nba/team/schedule/_/name/lac/la-clippers
 
-### What Fans Are Asking on X (Dec 31, 2026 — checked 6:40 AM PT)
-*Real fan questions, quoted in the fans' own words. These are fan posts, not reports.*
-1. "Why are the veterans being prioritized in critical moments at the expense of our young players' development? Is Ty Lue the right coach for this rebuild?" — @baller_zuri https://x.com/baller_zuri/status/2138439499692621904
-2. "What has Ty Lue won the Clippers over the past five seasons? First-round exits? Missed playoffs? Play-in losses?" — @CJKap25 https://x.com/CJKap25/status/2138396132279816584
-3. "Tell Me Why-ee, The Clippers keep blowing 4th Quarter 20 point leads" (Backstreet Boys parody) — @MViTradingSys https://x.com/MViTradingSys/status/2138427991755800695
+### What Fans Are Asking on X (Jan 1, 2027 — checked 6:40 AM PT)
+- @ryannpicks: "clippers led by 23 and STILL lost to indiana 120-118 … clippers choked or pacers earned it?" https://x.com/ryannpicks/status/2138791500750483942
+- @SleeperClippers (fan-made trade idea): "Mock trade: Clippers receive: • RJ Barrett Raptors receive: • Max Strus • Brook Lopez Who says no? 🤔" https://x.com/SleeperClippers/status/2138819213687189511
+- @Kapachzilla (fan-made trade idea): "Mock trade: Clippers receive: Jakob Poeltl RJ Barrett Raptors receive: Brook Lopez Aaron Gordon Who says no?" https://x.com/Kapachzilla/status/2138843917017919805
+- @JetsClipper: "Was he though? A lot of draft experts expected DP, MBJ, & Acuff would be better NBA players than Wagler." https://x.com/JetsClipper/status/2138787032117977180
 
-### Real Fan Takes & Mailbag Candidates (Dec 31, 2026)
-*Fan opinions, not reports. Quote them as fan takes.*
-1. "Said this on draft day Baba Miller > Keaton Wagler. Dude should have never fell to RD2. Absolute DAWG" — @BSDtakes https://x.com/BSDtakes/status/2138412251094867969
-2. "It's obviously a rebuild. So far so good. The young core of Wagler, Miller, Yanic, Sanders and Dick is promising." — @johnstodder https://x.com/johnstodder/status/2138543578666484123
-3. "It honestly makes zero sense for BI to be playing any minutes until next year, maybe low minutes off the bench this year after the deadline." — @clownmojo https://x.com/clownmojo/status/2138517014176272713
-4. "Baba Miller, Keaton Wagler, Yannick Konan Niederhauser and Kobe Sanders balling out to get that magical ring in 2035." — @solo_made_it https://x.com/solo_made_it/status/2138631218614706659
-5. *(Fan-made sell-off idea, not a report; post cites an outdated 6-23 record)* "If they can move AG, Garland, Ingram, Lopez, & Strus, Clips will be in prime position…" — @Alex_PorterEnt https://x.com/Alex_PorterEnt/status/2138479339247464855
+### Real Fan Takes & Mailbag Candidates (Jan 1, 2027)
+- @followAdamA: "Just 3 games ago people said Wagler was a bust. Just 2 games ago people were worried about Yanic. Stay level, #ClipperNation The young guys will continue to lay the foundation for the future in 2027." https://x.com/followAdamA/status/2138862842157908029
+- @SleeperClippers: "New Year's Resolutions for the Clippers 🎆 • Get a first round pick for Brook Lopez • Explore Garland and Ingram trades • Find a new head coach • If Garland is moved, find a new ball handler to pair with Wagler" https://x.com/SleeperClippers/status/2138860266255237471
+- @The_General5: "Clippers have to trade Brandon Ingram… makes no sense to have him on the roster. Would rather have Aaron Gordon than Brandon Ingram" https://x.com/The_General5/status/2138751792364081217
+- @pieterboon5: "Apart from the losing matches. I live watching wagler, baba and yanic the last couple games! Clippers 100% need too keep those! #ClipperNation" https://x.com/pieterboon5/status/2138941183590014985
+- @Blacklagoonirl: "they have nothing! Would be organizational malpractice to build around Garland/BI" https://x.com/Blacklagoonirl/status/2138842611146441139
 
-### Saturday Mailbag Questions & Callout Angles (Dec 31)
-- **Top Mailbag Questions to Pull:**
-  1. Should the young core close games even when the veterans are healthy? (@baller_zuri)
-  2. Baba Miller or Keaton Wagler: who's the better long-term piece? (@BSDtakes)
-  3. Should Brandon Ingram's minutes shrink after the deadline? (@clownmojo)
-- **Callout angle (post Fri/Sat):** "2027 New Year's resolutions for the Clippers." Fans send one resolution for the team (closing lineups, deadline moves, more Wagler/Baba minutes) for Saturday's Mailbag.
-- **Backup callout:** "Road-trip report card." Fans grade the six-game trip (Dec 29–Jan 7) so far after Cleveland and Toronto.
+### Saturday Mailbag Questions & Callout Angles (Fri Jan 1 — callout day)
+- Mailbag Q: "New Year's resolution for the front office: what's the ONE move you make before the deadline?" (built on @SleeperClippers' resolutions list)
+- Mailbag Q: "Garland: sell high after 23 in Cleveland, or keep him next to Wagler?"
+- Mailbag Q: "Lopez trade: picks only, or take back a player like RJ Barrett?" (fan-made trade idea; Barrett talks unverified)
+- Fresh Friday callout angle: "New Year, new Mailbag. Drop your 2027 Clippers resolutions and trade-deadline questions for Saturday's Mailbag."
 
-### TikTok Audio / Format Ideas (Tokchart, checked Dec 31, 2026 at 6:40 AM PT)
-- **"Seasons of Love" (Rent cast)** — #8 on Tokchart's worldwide chart today (https://tokchart.com/tiktok-trending-sounds). Format: "525,600 minutes" Clippers 2026 year-in-review montage (Kawhi trade to Toronto, Gordon trade, Wagler/Baba rookie flashes). Fits New Year's Eve.
-- **"Night Changes" (One Direction)** — #10 worldwide on Tokchart today (https://tokchart.com/tiktok-trending-sounds). Format: "how the roster changed in one year" before/after slideshow, ending on the young core.
+### TikTok Audio / Format Ideas (checked Jan 1, 2027 at 6:40 AM PT)
+- Tokchart's trending-sounds dashboard required sign-in this morning, so no specific trending audio was verified today. Do not name a "trending" sound without re-checking.
+- Format idea (no specific audio): "New Year's resolutions for the Clippers" list video — one resolution per beat cut (Lopez for a 1st, Garland decision, more Yanic minutes), tied to the Friday Mailbag callout.
+- Format idea: "Then vs. now" young-core split — "3 games ago: bust talk" → Wagler 15 PTS/6 AST and Yanic career-high 21 in Cleveland (ESPN box).
 
 ---
 
