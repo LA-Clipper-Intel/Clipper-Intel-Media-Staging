@@ -1,6 +1,6 @@
 # LA Clipper Intel — Daily Verified Brief
 
-**Last verified:** Friday, January 1, 2027 — 2:45 PM PT  
+**Last verified:** Friday, January 1, 2027 — 10:45 PM PT  
 **Verified by:** Clipper Intel — X & Breaking Radar (live ESPN, NBA.com, X beat writers, Tokchart)  
 **ElevenLabs status:** status.elevenlabs.io loaded with no outage banner visible; per-component status did not render (checked Jan 1, 2027 — 6:38 AM PT)  
 
@@ -9,44 +9,42 @@
 ## 1. Last Game & Next Game (Fixed-Date Box Score + Live Schedule)
 
 ### Last Game
-- **Date / Matchup:** Thu, Dec 31, 2026 — LA Clippers at Cleveland Cavaliers (Rocket Arena, Cleveland, OH)
-- **Final Score:** Cavaliers 135, Clippers 123 (**L**). Quarters LAC 24-39-22-38, CLE 35-30-36-34. FG: LAC 43-87 (49%), 14-36 3PT, 23-27 FT, 13 TO; CLE 51-89 (57%), 13-33 3PT, 20-24 FT, 10 TO. Cleveland leads the season series 1-0. Officials: Ray Acosta, Eric Dalen, Brent Haskill. — *Source: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910228, checked Dec 31, 2026 at 2:42 PM PT*
-- **Current Record:** **6–27** (5–11 Home, 1–16 Away), **L4**, 1–9 in last 10 — *Source: ESPN standings https://www.espn.com/nba/standings, checked Jan 1, 2027 at 6:38 AM PT*
-- **Standings:** 14th in the West, 22.5 GB of 1st-place San Antonio (30–6). New Orleans (8–28, L10) is 13th after losing 116–111 to the Lakers on Dec 31; Sacramento (4–28, L6) is 15th after losing 123–105 to Denver on Dec 31. — *Source: ESPN standings, checked Jan 1, 2027 at 6:38 AM PT*
-- **Top 3 Clippers Lines (Dec 31 fixed-date box score — ESPN):**
-  1. **Darius Garland:** 23 PTS, 1 REB, 4 AST (8-15 FG, 3-6 3PT, 4-4 FT, 28 MIN, -15) — started, first game back from left ankle sprain
-  2. **Yanic Konan Niederhäuser:** 21 PTS, 9 REB, 1 AST, 1 BLK (8-11 FG, 1-1 3PT, 4-4 FT, 20 MIN off bench, +5) — career high per Joey Linn https://x.com/joeylinn_/status/2138763029307346962
-  3. **Keaton Wagler:** 15 PTS, 1 REB, 5 AST, 2 STL (5-11 FG, 1-4 3PT, 4-5 FT, 21 MIN off bench, -10)
-- **Other Notable Dec 31 Lines (ESPN):** Max Strus 12 PTS (3-7 3PT); Brandon Ingram 10 PTS, 5 REB, 2 AST (4-12 FG, 0-4 3PT, -22); Brook Lopez 9 PTS, 4 REB, 2 BLK; Jalen Pickett 8 PTS (2-2 3PT), 3 AST, +13; Gradey Dick 8 PTS; Aaron Gordon 7 PTS, 6 REB; Isaiah Jackson 4 PTS in 10 MIN; Kobe Sanders 3 PTS; Cam Christie 3 PTS. DNP-Coach's Decision: Zeke Nnaji. Baba Miller did not play (OUT). Clippers starters: Ingram, Gordon, Lopez, Sanders, Garland (Tomer Azarly https://x.com/TomerAzarly/status/2138726206388552159). CLE: Donovan Mitchell 42 PTS, 9 AST (16-26 FG); Evan Mobley 21 PTS, 10 REB; James Harden 19 PTS, 6 AST; Jarrett Allen 17 PTS. Cleveland is 16–18.
-- **Postgame note:** per Tomer Azarly (citing Stathead), the 6-27 start is the Clippers' worst through 33 games since 1999 and the 4th worst 33-game start in franchise history https://x.com/TomerAzarly/status/2138763224065687851
+- **Date / Matchup:** Fri, Jan 1, 2027 — LA Clippers at Toronto Raptors (Scotiabank Arena, Toronto, ON); second night of a back-to-back.
+- **Final Score:** Raptors 130, Clippers 95 (**L**). Quarters LAC 29-18-25-23, TOR 33-27-28-42. FG: LAC 33-81 (41%), 11-34 3PT (32%), 18-23 FT, 20 TO; TOR 45-93 (48%), 17-44 3PT, 23-27 FT, 8 TO. Toronto wins the season series 2-0 (Game 1: TOR 125-118 at LAC). Officials: Tre Maddox, Karl Lane, Simone Jelks. — *Source: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910237, checked Jan 1, 2027 at 10:40 PM PT*
+- **Current Record:** **6–28** (5–11 Home, 1–17 Away), **L5**, 1–9 in last 10 — *Source: ESPN standings https://www.espn.com/nba/standings, checked Jan 1, 2027 at 10:40 PM PT*
+- **Standings:** 14th in the West, 23.5 GB of 1st-place San Antonio (31–6). New Orleans (8–28, L10) is 13th; Sacramento (4–28, L6) is 15th. — *Source: ESPN standings, checked Jan 1, 2027 at 10:40 PM PT*
+- **Top 3 Clippers Lines (Jan 1 fixed-date box score — ESPN):**
+  1. **Keaton Wagler:** 27 PTS, 4 REB, 2 AST (8-18 FG, 6-11 3PT, 5-5 FT, 30 MIN, -8) — started; 6 threes are the most by a teenager in a game in Clippers franchise history per Clippers PR
+  2. **Jalen Pickett:** 11 PTS (4-6 FG, 3-4 3PT, 12 MIN off bench, -17) — left the game with a left calf contusion
+  3. **Aaron Gordon:** 9 PTS, 9 REB, 2 AST (2-4 FG, 5-6 FT, 20 MIN, -12)
+- **Other Notable Jan 1 Lines (ESPN):** Max Strus 9 PTS, 7 REB, 4 AST (1-6 3PT, 27 MIN); Yanic Konan Niederhäuser 9 PTS, 7 REB in 18 MIN; Brandon Ingram 8 PTS (4-8 FG), 2 REB, -21; Isaiah Jackson 7 PTS, 4 REB; Gradey Dick 7 PTS, 2 STL; Brook Lopez 0 PTS (0-3), 5 AST; Cam Christie 3 PTS; Zeke Nnaji 3 PTS in 5 MIN; Kobe Sanders 2 PTS in 29 MIN (-33). Did not play: Darius Garland (OUT), Baba Miller (OUT). Clippers starters: Gordon, Ingram, I. Jackson, Lopez, Wagler. TOR: Collin Murray-Boyles 28 PTS, 5 REB, 9 STL (11-15 FG); RJ Barrett 25 PTS, 5 AST; Immanuel Quickley 19 PTS, 8 AST; Ja'Kobe Walter 18 PTS (5-7 3PT); Nate Bittle 5 BLK. Toronto is 15–19. Toronto scored 42 in the 4th quarter.
+- **Postgame note:** Joey Linn https://x.com/joeylinn_/status/2139195240410218687 (posted Jan 1, 7:01 PM PT): Wagler 27 PTS with 6 threes, no other starter in double figures; LA is 6-28.
 - **Prior Recent Results (Fixed-Date):**
+  - Thu, Dec 31 @ Cleveland — **L 135–123** (Garland 23 PTS in return; Niederhäuser career-high 21)
   - Tue, Dec 29 @ Indiana — **L 120–118** (blew a 23-point lead)
   - Sun, Dec 27 vs. Philadelphia — **L 119–117** (Intuit Dome)
   - Sat, Dec 26 vs. Memphis — **L 122–100** (Intuit Dome)
-  - Wed, Dec 23 vs. Golden State Warriors — **W 114–109** (Intuit Dome; snapped 8-game losing streak)
 
-### Next Game & Upcoming Schedule (All Times PT — verified vs. ESPN Clippers schedule https://www.espn.com/nba/team/schedule/_/name/lac/la-clippers, rechecked Jan 1, 2027 at 6:38 AM PT; ESPN lists times in ET, converted to PT)
-- **Next Game:** Fri, Jan 1, 2027 — 4:30 PM PT @ Toronto Raptors (Away) — second night of a back-to-back, game 3 of the six-game road trip.
-- **Sun, Jan 3 — 4:00 PM PT:** @ Washington Wizards (Away; MNMT)
+### Next Game & Upcoming Schedule (All Times PT — verified vs. ESPN Clippers schedule https://www.espn.com/nba/team/schedule/_/name/lac/la-clippers, rechecked Jan 1, 2027 at 10:40 PM PT; ESPN lists times in ET, converted to PT)
+- **Next Game:** Sun, Jan 3, 2027 — 4:00 PM PT @ Washington Wizards (Away; MNMT) — game 4 of the six-game road trip.
 - **Tue, Jan 5 — 4:00 PM PT:** @ Orlando Magic (Away)
 - **Thu, Jan 7 — 5:00 PM PT:** @ Milwaukee Bucks (Away)
 - **Sat, Jan 9 — 7:30 PM PT:** vs. Boston Celtics (Home, Intuit Dome) — road trip ends
 - **Mon, Jan 11 — 7:30 PM PT:** vs. Los Angeles Lakers (Home, Intuit Dome)
 - **Thu, Jan 14 — 7:00 PM PT:** @ Sacramento Kings (Away)
 - **Fri, Jan 15 — 7:30 PM PT:** vs. Orlando Magic (Home, Intuit Dome; NBA TV)
+- **Mon, Jan 18 — 7:30 PM PT:** vs. Phoenix Suns (Home, Intuit Dome; NBA TV)
 
 ---
 
 ## 2. Injury Report & Roster Moves (Source + Exact Time Checked PT)
 
-- **Official Clippers injury report for TODAY, Fri, Jan 1 @ Toronto (4:30 PM PT) — posted by Clippers PR 9:53 AM PT, checked Jan 1, 2027 at 10:45 AM PT:** OUT — Darius Garland (left ankle injury management), Baba Miller (illness), Bradley Beal (right knee injury management), Jordan Miller (left rotator cuff surgery), Nick Martinelli (two-way). Confirmed by Tomer Azarly (10:17 AM PT). — *Sources: Clippers PR https://x.com/ClippersPR/status/2139057343241257410; Tomer Azarly https://x.com/TomerAzarly/status/2139063488119275717*
-- **ESPN status labels (Clippers injuries page, checked Jan 1, 2027 at 2:45 PM PT):** Darius Garland **OUT** (Jan 1 note: ruled out for Friday's game vs. Toronto due to a left ankle sprain, per Ohm Youngmisuk of ESPN); Baba Miller **OUT** (Jan 1 note: foot, out for Friday's game vs. Toronto); Bradley Beal **OUT** (note dated Oct 14, knee); Jordan Miller **OUT** (note dated Aug 26: torn left rotator cuff surgery, re-evaluated in six months, per Law Murray). Note: Clippers PR's official report lists Baba Miller's reason as illness; ESPN/Rotowire's note says foot. The official NBA injury report PDF for Jan 1 could not be retrieved (NBA report host unreachable at 2:45 PM PT). — *Source: https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers*
-- **Roster moves:** No new Clippers roster moves found in beat-writer/insider X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation, Clippers PR) as of 2:45 PM PT Jan 1. — *Checked Jan 1, 2027 at 2:45 PM PT*
+- **ESPN status labels (Clippers injuries page, checked Jan 1, 2027 at 10:40 PM PT):** Jalen Pickett **GTD** (Jan 1 note: ruled out for the remainder of Friday's game vs. Toronto due to a left calf contusion, per NBA writer Justin Russo); Baba Miller **OUT** (foot); Darius Garland **OUT** (left ankle sprain); Bradley Beal **OUT** (knee, note dated Oct 14); Jordan Miller **OUT** (torn left rotator cuff surgery, note dated Aug 26). Garland and Baba Miller did not play Jan 1 @ TOR (absent from ESPN box score). No status yet for Sun, Jan 3 @ WAS. — *Source: https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers*
+- **Roster moves:** No new Clippers roster moves found in beat-writer/insider X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation, Clippers PR) as of 10:40 PM PT Jan 1. — *Checked Jan 1, 2027 at 10:40 PM PT*
+- **Official Clippers injury report for TODAY, Fri, Jan 1 @ Toronto (4:30 PM PT) — posted by Clippers PR 9:53 AM PT, checked Jan 1, 2027 at 10:45 AM PT (pre-game — SUPERSEDED):** OUT — Darius Garland (left ankle injury management), Baba Miller (illness), Bradley Beal (right knee injury management), Jordan Miller (left rotator cuff surgery), Nick Martinelli (two-way). Confirmed by Tomer Azarly (10:17 AM PT). — *Sources: Clippers PR https://x.com/ClippersPR/status/2139057343241257410; Tomer Azarly https://x.com/TomerAzarly/status/2139063488119275717*
+- **ESPN status labels (Clippers injuries page, checked Jan 1, 2027 at 2:45 PM PT) (pre-game — SUPERSEDED):** Darius Garland **OUT** (Jan 1 note: ruled out for Friday's game vs. Toronto due to a left ankle sprain, per Ohm Youngmisuk of ESPN); Baba Miller **OUT** (Jan 1 note: foot, out for Friday's game vs. Toronto); Bradley Beal **OUT** (note dated Oct 14, knee); Jordan Miller **OUT** (note dated Aug 26: torn left rotator cuff surgery, re-evaluated in six months, per Law Murray). Note: Clippers PR's official report lists Baba Miller's reason as illness; ESPN/Rotowire's note says foot. The official NBA injury report PDF for Jan 1 could not be retrieved (NBA report host unreachable at 2:45 PM PT). — *Source: https://www.espn.com/nba/team/injuries/_/name/lac/la-clippers*
 - **Dec 31 @ CLE outcome (ESPN box score, checked Dec 31, 2026 at 2:42 PM PT):** Darius Garland (left ankle sprain, was Questionable) returned and started, 28 MIN; Keaton Wagler (left shoulder, was Questionable) played 21 MIN off the bench; Isaiah Jackson played 10 MIN; Baba Miller did not play.
 - **Official NBA injury report for TODAY, Thu, Dec 31 @ CLE (12:00 PM PT / 3:00 PM ET) — report time 12/31/26 09:30 AM ET (6:30 AM PT), checked Dec 31, 2026 at 6:38 AM PT (pre-game — SUPERSEDED by the outcome above):** Darius Garland — **Questionable** (left ankle sprain); Baba Miller — **Questionable** (right foot injury management); Keaton Wagler — **Questionable** (left shoulder soreness, per Clippers PR's Dec 30 report); Bradley Beal — **Out** (right knee injury management); Jordan Miller — **Out** (left rotator cuff surgery); Nick Martinelli — **Out** (G League – Two-Way). Unchanged from the Dec 30 report. — *Sources: NBA official injury report https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_09_30AM.pdf, checked Dec 31, 2026 at 6:38 AM PT; Clippers PR https://x.com/ClippersPR/status/2138393717715210419 (posted Dec 30, 1:56 PM PT)*
-- **Status check (Dec 30, 2:36 PM PT) — SUPERSEDED by the Dec 31 report above:** Garland upgraded Out → Questionable; Wagler added Questionable; Baba Miller Questionable; Isaiah Jackson removed from the report. — *Source: NBA official injury report https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_05_30PM.pdf, checked Dec 30, 2026 at 2:36 PM PT*
-
-- **Status check (Dec 29, 6:45 PM PT):** Darius Garland (left ankle sprain, listed **DOUBTFUL**) did not play Dec 29 @ IND (absent from ESPN box score, checked 6:45 PM PT). Isaiah Jackson and Baba Miller were **AVAILABLE** off the bench (Tomer Azarly https://x.com/TomerAzarly/status/2138056894111789095, posted 3:37 PM PT); Miller played 19 MIN, Jackson DNP-Coach's Decision. Bradley Beal (knee) and Jordan Miller (left rotator cuff surgery) remain **OUT**. Nick Martinelli is **OUT** (Tomer Azarly, Dec 28, 2:03 PM PT). No new Clippers roster moves found in beat-writer X check (Shams, Stein, Law Murray, Tomer Azarly, Joey Linn, Clips Nation) as of 6:42 PM PT Dec 29. — *Sources: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213, checked Dec 29, 2026 at 6:45 PM PT; Tomer Azarly https://x.com/TomerAzarly/status/2138056894111789095 (posted 3:37 PM PT); Tomer Azarly https://x.com/TomerAzarly/status/2137670704531394890*
 
 - **Darius Garland (G):** **Did not play Tue, Dec 29 @ IND** (left ankle sprain; listed **DOUBTFUL**). Absent from ESPN box score, checked Dec 29, 2026 at 6:45 PM PT. **was OUT Dec 27** (left ankle sprain) vs. Philadelphia; listed **day-to-day** and traveling on the upcoming road trip. Inactive for LAC Dec 27. — *Sources: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213, checked Dec 29, 2026 at 6:45 PM PT; Law Murray https://x.com/LawMurrayTheNU/status/2137966666269266180 (posted 9:39 AM PT); Tomer Azarly https://x.com/TomerAzarly/status/2137971378024571150 (posted 9:57 AM PT); RotoWire https://www.rotowire.com/basketball/headlines/darius-garland-injury-downgraded-to-doubtful-546105 (updated 9:50 AM PT). Checked Dec 29, 2026 at 10:40 AM PT; NBA.com box score, checked Dec 27, 2026 at 10:45 PM PT; Joey Linn https://x.com/joeylinn_/status/2137341266795102427 (posted 4:14 PM PT); Tomer Azarly https://x.com/TomerAzarly/status/2137340725931200607 (posted 4:11 PM PT)*
 - **Isaiah Jackson (F/C):** **AVAILABLE** off the bench Tue, Dec 29 @ IND; **DNP-Coach's Decision**. (Tomer Azarly https://x.com/TomerAzarly/status/2138056894111789095, posted 3:37 PM PT). **was OUT Dec 27** (illness) vs. Philadelphia; participated in 5-on-5 scrimmages Dec 27 and is traveling on the road trip. Inactive for LAC Dec 27. — *Sources: ESPN box score https://www.espn.com/nba/boxscore/_/gameId/401910213, checked Dec 29, 2026 at 6:45 PM PT; Tomer Azarly https://x.com/TomerAzarly/status/2138056894111789095 (posted 3:37 PM PT); Law Murray https://x.com/LawMurrayTheNU/status/2137966666269266180 (posted 9:39 AM PT); Tomer Azarly https://x.com/TomerAzarly/status/2137971378024571150 (posted 9:57 AM PT). Checked Dec 29, 2026 at 10:40 AM PT; NBA.com box score, checked Dec 27, 2026 at 10:45 PM PT; Tomer Azarly https://x.com/TomerAzarly/status/2137340725931200607 (posted 4:11 PM PT)*
@@ -115,14 +113,14 @@
 
 ## 5. Do Not Use (Banned / Failed-Verification Items)
 
-- Any claim that Garland or Baba Miller will play tonight (Jan 1) @ Toronto — both officially OUT per Clippers PR (9:53 AM PT).
 - "Wagler started the second half ahead of Garland" on Dec 31 — fan-account claim (x.com/0xkyliekim), not verified in ESPN box/play-by-play; do not use.
 - "Wagler's 6 assists were a career high" — fan-account claim; wrong, ESPN and NBA.com show 5 AST on Dec 31. Do not use.
 - Any claim of Clippers–Raptors Barrett trade talks as fact (see Rumors) and any specific Barrett salary figure (not verified today).
 - Fan "year in review" posts listing league punishments/fines/suspensions for the Clippers — unverified and legal/ownership-sensitive; do not use.
-- **6–26 record — outdated; current record is 6–27 (ESPN, checked Dec 31, 2026 2:44 PM PT)**
+- **6–26 / 6–27 record — outdated; current record is 6–28 (ESPN, checked Jan 1, 2027 at 10:40 PM PT)**
+- **Do not call Wagler's 6 threes a franchise record outright — Clippers PR framed it as the most by a teenager in a game in franchise history.**
 - **Garland 'questionable/doubtful/out' for Cleveland — outdated; he played Dec 31**
-- **Dec 29 @ IND box score as 'last game' — superseded by Dec 31 @ CLE**
+- **Dec 29 @ IND box score as 'last game' — superseded by Jan 1 @ TOR (Dec 31 @ CLE is also no longer last game)**
 - **Do not call Aaron Gordon's situation a trade request or a done deal; as of Dec 30, 2:40 PM PT it is Sam Amick's report that he is open to a trade.**
 - **Do not name or describe the "franchise record" Keaton Wagler set** from the Clippers' Dec 30 post — the post does not specify it and it was not verified.
 - **Do not use @WireReportOrg's Brook Lopez on/off split ("outscored by 82 points in the 117 minutes Lopez sat")** — not verified against NBA.com lineup data.
@@ -138,7 +136,7 @@
 - **Never call Intuit Dome "Crypto.com Arena"** (home arena is Intuit Dome, Inglewood, CA).
 - **Never repeat or treat as real the @NbaTradeWire Mikal Bridges trade post**, the secondhand Aaron Gordon flip rumor (@TheBigLead citing Scotto), or the Chris Mannix "everyone except Wagler available / Garland to Memphis" rumor.
 - **Never speculate on a concussion diagnosis or long-term timeline for Yanic Konan Niederhäuser or Darius Garland** beyond the officially confirmed descriptions (Garland's listed injury is a left ankle sprain; Niederhäuser has been active since returning from his Dec 23 head injury).
-- **Never cite 6–24 or 6–25 as the current record or the Dec 26/27 games as the last game.**
+- **Never cite 6–24, 6–25, 6–26, or 6–27 as the current record or the Dec 26/27/29/31 games as the last game. Current record is 6–28.**
 - **Never say the Clippers delayed opening their locker room on Dec 27.** Tomer Azarly's 40–50 minute locker-room delay posts were about the **76ers** locker room (https://x.com/TomerAzarly/status/2137414586995548269), and no reason was given.
 - **Never post fan-made or Grok-made trade ideas as reports**, such as Lopez for Jaden Hardy and seconds or Lopez for Collin Sexton.
 - **Never report a Lopez or Strus trade as done** — only Stein's reported pick-accumulation effort and unverified Lakers-interest chatter exist as of Dec 29, 6:40 AM PT.
